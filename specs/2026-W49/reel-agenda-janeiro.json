@@ -1,0 +1,11 @@
+{"id":"2026-12-04-agenda-janeiro","tema":"escuro","seed":3,
+ "capa":{"kicker":"Agenda","titulo":"Sua agenda de *janeiro* começa agora"},
+ "cenas":[
+  {"tipo":"gancho","dur":2.9,"pre":"Dezembro chegou.","titulo":"E a agenda de *janeiro?*"},
+  {"tipo":"texto","dur":2.3,"titulo":"4 coisas para fazer esta semana:"},
+  {"tipo":"ponto","dur":3.6,"num":"01","titulo":"Chame quem já te contratou","texto":"Uma mensagem para cada cliente de 2026, com as datas livres de janeiro."},
+  {"tipo":"ponto","dur":3.6,"num":"02","titulo":"Monte um pacote de férias","texto":"Ensaio curto, entrega rápida e preço fechado."},
+  {"tipo":"ponto","dur":3.6,"num":"03","titulo":"Divulgue o Carnaval já","texto":"Em 2027 ele vai de 6 a 10 de fevereiro."},
+  {"tipo":"ponto","dur":3.6,"num":"04","titulo":"Peça avaliação de dezembro","texto":"Avaliação recente ajuda o próximo cliente a decidir."},
+  {"tipo":"fundador","dur":4.6,"chamada":"No Showframe, as avaliações ficam no perfil, junto do portfólio e dos preços."}
+ ]}

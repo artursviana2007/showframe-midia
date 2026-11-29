@@ -1,0 +1,361 @@
+[
+ {
+  "id": "2026-12-01-erros-orcamento",
+  "tema": "claro",
+  "slides": [
+   {
+    "tipo": "capa",
+    "kicker": "Orçamento",
+    "titulo": "5 erros no orçamento que *espantam* o cliente",
+    "sub": "Salve para revisar antes de mandar o próximo."
+   },
+   {
+    "tipo": "ponto",
+    "num": "01",
+    "titulo": "Demorar para responder",
+    "texto": "Quem pede orçamento quase sempre chama mais de um profissional. Quem responde primeiro começa a conversa na frente."
+   },
+   {
+    "tipo": "ponto",
+    "num": "02",
+    "titulo": "Mandar só o preço",
+    "texto": "Um número solto vira comparação. Diga o que está incluso: horas, quantidade de fotos, prazo de entrega."
+   },
+   {
+    "tipo": "ponto",
+    "num": "03",
+    "titulo": "Não perguntar nada antes",
+    "texto": "Data, local, duração e o que o cliente imagina. Sem isso, o valor é um chute, para cima ou para baixo."
+   },
+   {
+    "tipo": "ponto",
+    "num": "04",
+    "titulo": "Orçamento sem validade",
+    "texto": "Sem prazo, o cliente deixa para depois. “Esse valor vale até sexta” dá um motivo para decidir."
+   },
+   {
+    "tipo": "ponto",
+    "num": "05",
+    "titulo": "Sumir depois de enviar",
+    "texto": "Uma mensagem educada dois ou três dias depois destrava muito orçamento parado. Isso é atendimento, não insistência."
+   },
+   {
+    "tipo": "fundador",
+    "chamada": "No Showframe, o pedido chega pelo chat e a proposta sai com valor, data e sinal."
+   }
+  ]
+ },
+ {
+  "id": "2026-12-03-datas-2027",
+  "tema": "claro",
+  "slides": [
+   {
+    "tipo": "capa",
+    "kicker": "Calendário 2027",
+    "titulo": "As datas fortes de *2027* para quem fotografa e filma",
+    "sub": "Salve agora e abra a agenda antes da concorrência."
+   },
+   {
+    "tipo": "lista",
+    "titulo": "1º semestre",
+    "itens": [
+     {
+      "rotulo": "6 a 10 fev",
+      "texto": "Carnaval (a terça é dia 9)"
+     },
+     {
+      "rotulo": "28 mar",
+      "texto": "Páscoa"
+     },
+     {
+      "rotulo": "9 mai",
+      "texto": "Dia das Mães"
+     },
+     {
+      "rotulo": "12 jun",
+      "texto": "Dia dos Namorados, num sábado"
+     }
+    ],
+    "nota": "Junho ainda tem as festas juninas no país inteiro."
+   },
+   {
+    "tipo": "lista",
+    "titulo": "2º semestre",
+    "itens": [
+     {
+      "rotulo": "8 ago",
+      "texto": "Dia dos Pais"
+     },
+     {
+      "rotulo": "12 out",
+      "texto": "Dia das Crianças, numa terça"
+     },
+     {
+      "rotulo": "26 nov",
+      "texto": "Black Friday"
+     },
+     {
+      "rotulo": "25 dez",
+      "texto": "Natal"
+     }
+    ],
+    "nota": "Dezembro também é mês de formaturas e confraternizações."
+   },
+   {
+    "tipo": "ponto",
+    "num": "+1",
+    "titulo": "Divulgue umas 6 semanas antes",
+    "texto": "Ensaio de Dia das Mães se vende em março e abril, não na véspera. Monte o pacote, poste e abra a agenda cedo."
+   },
+   {
+    "tipo": "ponto",
+    "num": "+2",
+    "titulo": "Venda também os dias parados",
+    "texto": "Dia de semana sem evento é agenda livre. Crie um pacote só para esses dias, sem mexer no preço do sábado."
+   },
+   {
+    "tipo": "fundador",
+    "chamada": "No Showframe, a data entra na agenda sozinha quando o cliente aceita a proposta."
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-tres-pacotes",
+  "tema": "claro",
+  "slides": [
+   {
+    "tipo": "capa",
+    "kicker": "Preço",
+    "titulo": "Como montar *3 pacotes* que se vendem sozinhos",
+    "sub": "O cliente para de perguntar “quanto é?” e começa a escolher."
+   },
+   {
+    "tipo": "ponto",
+    "num": "01",
+    "titulo": "Por que três?",
+    "texto": "Com uma opção, a conversa vira “sim ou não”. Com três, vira “qual delas”."
+   },
+   {
+    "tipo": "ponto",
+    "num": "02",
+    "titulo": "O primeiro é o essencial",
+    "texto": "O mínimo bem feito, para quem tem orçamento curto e não quer sair sem você."
+   },
+   {
+    "tipo": "ponto",
+    "num": "03",
+    "titulo": "O do meio é o que você quer vender",
+    "texto": "Coloque nele o que faz sentido para a maioria. Ele precisa parecer o melhor custo-benefício."
+   },
+   {
+    "tipo": "ponto",
+    "num": "04",
+    "titulo": "O último é o completo",
+    "texto": "Mais horas, vídeo, segundo fotógrafo. Ele faz o do meio parecer acessível."
+   },
+   {
+    "tipo": "tela",
+    "num": "05",
+    "titulo": "Dê nome, não número",
+    "texto": "“Dia inteiro” explica mais que “Pacote 2”. E deixe claro o que muda de um para o outro.",
+    "tela": "servicos"
+   },
+   {
+    "tipo": "fundador",
+    "chamada": "No Showframe, seus serviços e preços ficam no perfil, prontos para o cliente comparar."
+   }
+  ]
+ },
+ {
+  "id": "2026-12-06-duvidas-fundador",
+  "tema": "escuro",
+  "slides": [
+   {
+    "tipo": "capa",
+    "kicker": "Fundador",
+    "titulo": "Vaga de fundador: as dúvidas que *já* recebemos",
+    "sub": "Respostas curtas e diretas. Arrasta."
+   },
+   {
+    "tipo": "ponto",
+    "num": "01",
+    "titulo": "Preciso pagar agora?",
+    "texto": "Não. A inscrição só reserva a sua vaga entre os 50. A assinatura é feita no app, no lançamento, se você quiser."
+   },
+   {
+    "tipo": "ponto",
+    "num": "02",
+    "titulo": "De onde vêm os clientes?",
+    "texto": "Do próprio app, que é grátis para quem contrata. O cliente busca por cidade, estilo e tipo de evento."
+   },
+   {
+    "tipo": "ponto",
+    "num": "03",
+    "titulo": "Já tenho Instagram. Pra que mais um?",
+    "texto": "No Instagram, o alcance depende do algoritmo. No Showframe, quem está ali já quer contratar alguém."
+   },
+   {
+    "tipo": "ponto",
+    "num": "04",
+    "titulo": "Posso cancelar?",
+    "texto": "Sim, a qualquer momento, nos ajustes de assinatura da App Store ou do Google Play."
+   },
+   {
+    "tipo": "ponto",
+    "num": "05",
+    "titulo": "Quando lança e onde funciona?",
+    "texto": "No início de 2027, no Brasil inteiro. Os fundadores ficam sabendo antes de todo mundo."
+   },
+   {
+    "tipo": "fundador",
+    "chamada": "Ficou alguma dúvida? Manda no direct que a gente responde."
+   }
+  ]
+ },
+ {
+  "id": "coringa-portfolio",
+  "tema": "claro",
+  "slides": [
+   {
+    "tipo": "capa",
+    "kicker": "Portfólio",
+    "titulo": "O que colocar no portfólio *(e o que tirar)*",
+    "sub": "Seu portfólio atrai o tipo de trabalho que ele mostra."
+   },
+   {
+    "tipo": "ponto",
+    "num": "01",
+    "titulo": "Tire as fotos repetidas",
+    "texto": "Dez fotos parecidas do mesmo evento cansam. Fique com as duas ou três melhores de cada trabalho."
+   },
+   {
+    "tipo": "ponto",
+    "num": "02",
+    "titulo": "Tire o que você não quer mais fazer",
+    "texto": "Se não quer mais fotografar aniversário infantil, não mostre aniversário infantil."
+   },
+   {
+    "tipo": "ponto",
+    "num": "03",
+    "titulo": "Coloque o melhor primeiro",
+    "texto": "A primeira linha decide se a pessoa continua olhando. Comece pelo trabalho mais forte."
+   },
+   {
+    "tipo": "ponto",
+    "num": "04",
+    "titulo": "Coloque o contexto",
+    "texto": "Tipo de evento, cidade e um detalhe da história. O cliente se imagina ali."
+   },
+   {
+    "tipo": "tela",
+    "num": "05",
+    "titulo": "Mostre um trabalho inteiro",
+    "texto": "Do começo ao fim de um evento. Mostra que você entrega o dia todo, não só a foto boa.",
+    "tela": "perfil"
+   },
+   {
+    "tipo": "fundador",
+    "chamada": "No Showframe, o portfólio fica junto dos serviços, preços e avaliações, num perfil só."
+   }
+  ]
+ },
+ {
+  "id": "coringa-pos-entrega",
+  "tema": "escuro",
+  "slides": [
+   {
+    "tipo": "capa",
+    "kicker": "Pós-entrega",
+    "titulo": "Entregou o trabalho? Mande *estas 5 coisas*",
+    "sub": "É aqui que nasce a próxima indicação."
+   },
+   {
+    "tipo": "ponto",
+    "num": "01",
+    "titulo": "Um obrigado de verdade",
+    "texto": "Curto e pessoal. Cite um momento do dia que você lembra."
+   },
+   {
+    "tipo": "ponto",
+    "num": "02",
+    "titulo": "Como baixar e guardar",
+    "texto": "Explique o link e o prazo, e peça para salvar em mais de um lugar."
+   },
+   {
+    "tipo": "ponto",
+    "num": "03",
+    "titulo": "Um pedido de avaliação",
+    "texto": "Com o link pronto. Quanto mais fácil, mais gente avalia."
+   },
+   {
+    "tipo": "ponto",
+    "num": "04",
+    "titulo": "Um pedido de indicação",
+    "texto": "“Se alguém perguntar por fotógrafo, pode passar meu contato.” Simples assim."
+   },
+   {
+    "tipo": "ponto",
+    "num": "05",
+    "titulo": "Um lembrete para o futuro",
+    "texto": "Aniversário de casamento, gestação, formatura. Anote a data e chame de novo."
+   },
+   {
+    "tipo": "fundador",
+    "chamada": "No Showframe, o cliente avalia depois da entrega e a nota aparece no seu perfil."
+   }
+  ]
+ },
+ {
+  "id": "coringa-instagram-x-showframe",
+  "tema": "claro",
+  "slides": [
+   {
+    "tipo": "capa",
+    "kicker": "Por que o Showframe",
+    "titulo": "Instagram e Showframe *não* fazem a mesma coisa",
+    "sub": "Os dois servem. Para coisas diferentes."
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Onde cada um ajuda",
+    "itens": [
+     {
+      "rotulo": "Chegada",
+      "texto": "Instagram: algoritmo. Showframe: busca por cidade, estilo e evento."
+     },
+     {
+      "rotulo": "Quem vê",
+      "texto": "Instagram: quem rola o feed. Showframe: quem quer contratar."
+     },
+     {
+      "rotulo": "Orçamento",
+      "texto": "Instagram: direct misturado. Showframe: pedido e proposta no chat."
+     }
+    ]
+   },
+   {
+    "tipo": "lista",
+    "titulo": "E depois do sim",
+    "itens": [
+     {
+      "rotulo": "Agenda",
+      "texto": "Instagram: data anotada à parte. Showframe: entra sozinha na agenda."
+     },
+     {
+      "rotulo": "Perfil",
+      "texto": "Instagram: trabalho no meio da vida pessoal. Showframe: portfólio, serviços, preços e avaliações."
+     }
+    ]
+   },
+   {
+    "tipo": "frase",
+    "texto": "O Instagram continua útil. O Showframe é *mais um canal*, feito para fechar trabalho.",
+    "assinatura": "Showframe"
+   },
+   {
+    "tipo": "fundador",
+    "chamada": "Quer os dois trabalhando para você? Comece pela vaga de fundador."
+   }
+  ]
+ }
+]
