@@ -1,0 +1,53 @@
+{
+ "id": "2026-11-30-faz-por-menos",
+ "tema": "escuro",
+ "seed": 1,
+ "capa": {
+  "kicker": "Preço",
+  "titulo": "“Faz por *menos*?”\n3 respostas sem baixar o preço"
+ },
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "dur": 2.9,
+   "pre": "O cliente perguntou:",
+   "titulo": "“Faz por *menos?”*"
+  },
+  {
+   "tipo": "texto",
+   "dur": 2.4,
+   "titulo": "Antes de baixar o preço,\ntenta isso:"
+  },
+  {
+   "tipo": "ponto",
+   "dur": 3.8,
+   "num": "01",
+   "titulo": "Mude o pacote, não o preço",
+   "texto": "Tira horas ou itens e mantém o seu valor."
+  },
+  {
+   "tipo": "ponto",
+   "dur": 3.8,
+   "num": "02",
+   "titulo": "Pergunte quanto ele pode investir",
+   "texto": "Às vezes um pacote menor já resolve."
+  },
+  {
+   "tipo": "ponto",
+   "dur": 3.8,
+   "num": "03",
+   "titulo": "Mostre o que está incluso",
+   "texto": "Quem entende o que leva compara menos."
+  },
+  {
+   "tipo": "frase",
+   "dur": 3.2,
+   "texto": "Desconto sem troca ensina o cliente a *sempre* pedir."
+  },
+  {
+   "tipo": "fundador",
+   "dur": 4.6,
+   "chamada": "No Showframe, seus serviços e preços ficam no perfil. O cliente já chega sabendo."
+  }
+ ]
+}
