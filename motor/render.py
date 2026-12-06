@@ -12,7 +12,8 @@ Tipos de slide:
   frase      {texto, assinatura?}
   lista      {titulo, itens:[{rotulo, texto}], nota?}
   tela       {num?, titulo, texto, tela: busca|chat|proposta|agenda|servicos|perfil}
-  fundador   {chamada?}                      (sempre dourado)
+  fundador   {chamada?, preco?}              (sempre dourado; preco troca a linha 01,
+                                             padrão PRECO_PADRAO abaixo)
 Em titulo e texto, *palavra* vira destaque em Instrument Serif itálico.
 Gera <pasta_saida>/<id>/01.jpg, 02.jpg ...
 
@@ -22,6 +23,10 @@ import argparse, html, json, os, re, sys
 from pathlib import Path
 
 ACC = {"escuro": "#E8B94A", "claro": "#A87A1E", "ouro": "#080705"}
+
+# Linha de preço do slide de fundador. Preço do manual (seção 2). Se o preço mudar,
+# passe "preco" no slide de fundador da spec ou troque aqui depois da confirmação do Artur.
+PRECO_PADRAO = "R$ 35/mês nos 6 primeiros meses, depois R$ 69,90"
 
 def esc(s):
     return html.escape(str(s or ""))
@@ -34,9 +39,14 @@ def rich(s):
 
 def fonts_css(fdir):
     f = Path(fdir).resolve()
-    b = f / "fontsource-bricolage-grotesque-5.3.0/files"
-    m = f / "fontsource-manrope-5.3.0/files"
-    i = f / "fontsource-instrument-serif-5.3.0/files"
+    def pick(nome):  # aceita qualquer versão baixada pelo setup.sh (5.3.0, 5.3.1, ...)
+        ds = sorted(d for d in f.glob(f"fontsource-{nome}-*") if d.is_dir())
+        if not ds:
+            raise SystemExit(f"fonte {nome} não encontrada em {f}: rode motor/setup.sh")
+        return ds[-1] / "files"
+    b = pick("bricolage-grotesque")
+    m = pick("manrope")
+    i = pick("instrument-serif")
     out = []
     for w in (500, 600, 700, 800):
         out.append(f"@font-face{{font-family:'Bricolage';font-weight:{w};src:url('file://{b}/bricolage-grotesque-latin-{w}-normal.woff2')}}")
@@ -234,7 +244,7 @@ def slide_html(sl, tema, idx, total, fcss):
     elif tipo == "fundador":
         lead = f'<div class="lead">{rich(sl.get("chamada"))}</div>' if sl.get("chamada") else ""
         body = (f'{lead}<div class="ttl">Seja um dos<br>50 fundadores</div><ul>'
-                '<li><b>01</b><span>R$&nbsp;35/mês nos 6 primeiros meses, depois R$&nbsp;69,90</span></li>'
+                f'<li><b>01</b><span>{rich(sl.get("preco") or PRECO_PADRAO)}</span></li>'
                 '<li><b>02</b>Selo dourado de fundador, para sempre</li>'
                 '<li><b>03</b>Seus posts na frente nos 6 primeiros meses</li>'
                 '<li><b>04</b>Inscrição grátis, sem cobrança agora</li></ul>'
