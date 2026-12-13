@@ -1,0 +1,176 @@
+[
+ {
+  "id": "2026-12-14-entrega-natal",
+  "tema": "claro",
+  "slides": [
+   {
+    "tipo": "capa",
+    "kicker": "Dezembro",
+    "titulo": "“Consegue me entregar *antes do Natal*?”",
+    "sub": "Se essa pergunta já chegou, aqui vão 3 respostas prontas para copiar, sem prometer o que não dá."
+   },
+   {
+    "tipo": "ponto",
+    "num": "01",
+    "titulo": "Dê o prazo real, por escrito",
+    "texto": "“Consigo te entregar tudo até [data]. Se fechar comigo, esse prazo fica combinado por escrito.” Prazo escrito não vira discussão em janeiro."
+   },
+   {
+    "tipo": "ponto",
+    "num": "02",
+    "titulo": "Ofereça uma prévia",
+    "texto": "“Antes do Natal eu te mando uma prévia com algumas das melhores fotos. O restante chega até [data].” O cliente já tem o que mostrar, e a edição não sai atropelada."
+   },
+   {
+    "tipo": "ponto",
+    "num": "03",
+    "titulo": "Pressa tem preço",
+    "texto": "“Para entregar tudo antes do dia 24, consigo como entrega expressa, com um valor a mais.” Se nem assim der, diga já, não no dia 23."
+   },
+   {
+    "tipo": "fundador",
+    "chamada": "No Showframe, o pedido chega pelo chat e a proposta sai com valor, data e sinal.",
+    "preco": "R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-16-fora-da-capital",
+  "tema": "escuro",
+  "slides": [
+   {
+    "tipo": "capa",
+    "kicker": "Números reais",
+    "titulo": "“Isso é só pra fotógrafo de *capital*?”",
+    "sub": "Contamos as inscrições de fundador até 13/12/2026. Sem nomes, só os números."
+   },
+   {
+    "tipo": "ponto",
+    "num": "18",
+    "titulo": "dos 22 fundadores são de fora das capitais",
+    "texto": "Eles estão em 13 cidades que não são capital. Os outros 4 estão em 4 capitais."
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Fundadores nas *5 regiões*",
+    "itens": [
+     {
+      "rotulo": "8",
+      "texto": "no Sul · SC 7, PR 1"
+     },
+     {
+      "rotulo": "7",
+      "texto": "no Sudeste · MG 4, SP 2, ES 1"
+     },
+     {
+      "rotulo": "4",
+      "texto": "no Nordeste · CE 3, PE 1"
+     },
+     {
+      "rotulo": "2",
+      "texto": "no Norte · AM 1, PA 1"
+     },
+     {
+      "rotulo": "1",
+      "texto": "no Centro-Oeste · GO 1"
+     }
+    ],
+    "nota": "Contagem das inscrições de fundador em 13/12/2026: 22 de 50, em 17 cidades."
+   },
+   {
+    "tipo": "tela",
+    "num": "Brasil inteiro",
+    "titulo": "O cliente busca pela cidade do evento",
+    "texto": "Quem contrata procura por cidade, estilo e tipo de evento, e chega no seu portfólio.",
+    "tela": "busca"
+   },
+   {
+    "tipo": "fundador",
+    "chamada": "Sua cidade pode entrar na lista. A inscrição leva 1 minuto e não pede cartão.",
+    "preco": "R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-18-origem-clientes",
+  "tema": "claro",
+  "slides": [
+   {
+    "tipo": "capa",
+    "kicker": "Fechando 2026",
+    "titulo": "De onde veio *cada cliente* de 2026?",
+    "sub": "Indicação, Instagram, WhatsApp, cliente que voltou. Uma lista simples mostra onde colocar energia em 2027."
+   },
+   {
+    "tipo": "ponto",
+    "num": "01",
+    "titulo": "Liste os trabalhos do ano",
+    "texto": "Abra a agenda, as conversas e os recebimentos. Anote cada trabalho de 2026: mês, tipo e valor."
+   },
+   {
+    "tipo": "ponto",
+    "num": "02",
+    "titulo": "Anote de onde veio cada um",
+    "texto": "Indicação, Instagram, WhatsApp, cliente que voltou ou outro canal. Depois some quanto cada origem trouxe no ano."
+   },
+   {
+    "tipo": "ponto",
+    "num": "03",
+    "titulo": "Olhe os meses vazios",
+    "texto": "Quais meses ficaram parados e de onde veio o pouco que entrou neles. É ali que 2027 precisa de mais de um canal."
+   },
+   {
+    "tipo": "fundador",
+    "chamada": "Mais um canal para 2027: no Showframe, o cliente te encontra pela cidade do evento.",
+    "preco": "R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-20-vou-esperar",
+  "tema": "escuro",
+  "slides": [
+   {
+    "tipo": "capa",
+    "kicker": "Vaga de fundador",
+    "titulo": "“Vou esperar o app *lançar* pra ver.”",
+    "sub": "Pode esperar. Só que algumas coisas existem só para os 50 fundadores."
+   },
+   {
+    "tipo": "ponto",
+    "num": "01",
+    "titulo": "Selo dourado, para sempre",
+    "texto": "O selo de Fundador fica no seu perfil, nos seus posts e no seu card da busca. Quem entra depois não tem."
+   },
+   {
+    "tipo": "ponto",
+    "num": "02",
+    "titulo": "Na frente por 6 meses",
+    "texto": "Nos 6 primeiros meses, os posts de fundador aparecem acima dos outros no feed e no Explorar."
+   },
+   {
+    "tipo": "ponto",
+    "num": "03",
+    "titulo": "Destaque no lançamento",
+    "texto": "Fundador ganha destaque no Explorar quando o app chegar, no início de 2027, e tem acesso antecipado à primeira versão."
+   },
+   {
+    "tipo": "ponto",
+    "num": "04",
+    "titulo": "Preço de fundador",
+    "texto": "R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90. A assinatura é feita no app, no lançamento, pela App Store ou Google Play."
+   },
+   {
+    "tipo": "ponto",
+    "num": "05",
+    "titulo": "Inscrever não obriga a assinar",
+    "texto": "A inscrição leva 1 minuto, não pede cartão e nada é cobrado agora. A assinatura só acontece no app, se você decidir assinar, e dá para cancelar quando quiser."
+   },
+   {
+    "tipo": "fundador",
+    "chamada": "São 50 vagas, edição única. A inscrição só reserva a sua.",
+    "preco": "R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90"
+   }
+  ]
+ }
+]
