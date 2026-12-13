@@ -3,8 +3,8 @@
 Mudança de 05/12 (humanizar): 4 carrosséis do agente (seg, qua, sex, dom), alternando claro e escuro.
 Ter, qui e sáb são dias da equipe (roteiros no relatório da semana).
 
-Teste da semana (um só): carrossel curto, 5 slides (capa + 3 + fundador), na seg e na sex.
-Os de qua e dom seguem com 6 e 7 slides, para comparar.
+Teste da semana (um só): carrossel de dica curto, 5 slides (capa + 3 + fundador), na seg e na sex,
+contra 7 slides nos carrosséis de dica das semanas anteriores (24 a 78 contas alcançadas).
 
 Números reais (Supabase, contagem agregada de 13/12/2026, sem nomes): 22 inscritos, 10 estados,
 17 cidades; 18 inscritos em 13 cidades que não são capital e 4 em 4 capitais.
