@@ -30,7 +30,11 @@
    {
     "tipo": "fundador",
     "chamada": "No Showframe, o cliente aceita, recusa ou faz uma contraproposta no próprio chat.",
-    "preco": "R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90"
+    "preco": "R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90",
+    "cta": [
+     "Manda FUNDADOR",
+     "no direct"
+    ]
    }
   ]
  },
@@ -95,7 +99,11 @@
    {
     "tipo": "fundador",
     "chamada": "Filma, fotografa ou faz os dois? A inscrição leva 1 minuto e não pede cartão.",
-    "preco": "R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90"
+    "preco": "R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90",
+    "cta": [
+     "Manda FUNDADOR",
+     "no direct"
+    ]
    }
   ]
  },
@@ -135,8 +143,12 @@
    },
    {
     "tipo": "fundador",
-    "chamada": "Hoje é dia de família. Quando sobrar 1 minuto, sua vaga está no link da bio.",
-    "preco": "R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90"
+    "chamada": "Hoje é dia de família. Quando sobrar 1 minuto, manda FUNDADOR no direct.",
+    "preco": "R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90",
+    "cta": [
+     "Manda FUNDADOR",
+     "no direct"
+    ]
    }
   ]
  },
@@ -154,7 +166,7 @@
     "tipo": "ponto",
     "num": "1 min",
     "titulo": "É o tempo da inscrição",
-    "texto": "Nome, contato, cidade e o que você faz. Não pede cartão e nada é cobrado agora."
+    "texto": "Nome, contato, cidade e o que você faz. Não pede cartão e não tem cobrança na inscrição."
    },
    {
     "tipo": "ponto",
@@ -177,7 +189,11 @@
    {
     "tipo": "fundador",
     "chamada": "Um item a menos na lista de janeiro. A inscrição só reserva a sua vaga.",
-    "preco": "R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90"
+    "preco": "R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90",
+    "cta": [
+     "Manda FUNDADOR",
+     "no direct"
+    ]
    }
   ]
  },
@@ -225,7 +241,11 @@
    {
     "tipo": "fundador",
     "chamada": "No Showframe, o portfólio fica junto dos serviços, preços e avaliações, num perfil só.",
-    "preco": "R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90"
+    "preco": "R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90",
+    "cta": [
+     "Manda FUNDADOR",
+     "no direct"
+    ]
    }
   ]
  },
@@ -272,7 +292,11 @@
    {
     "tipo": "fundador",
     "chamada": "No Showframe, o cliente avalia depois da entrega e a nota aparece no seu perfil.",
-    "preco": "R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90"
+    "preco": "R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90",
+    "cta": [
+     "Manda FUNDADOR",
+     "no direct"
+    ]
    }
   ]
  }

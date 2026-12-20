@@ -12,8 +12,9 @@ Tipos de slide:
   frase      {texto, assinatura?}
   lista      {titulo, itens:[{rotulo, texto}], nota?}
   tela       {num?, titulo, texto, tela: busca|chat|proposta|agenda|servicos|perfil}
-  fundador   {chamada?, preco?}              (sempre dourado; preco troca a linha 01,
-                                             padrão PRECO_PADRAO abaixo)
+  fundador   {chamada?, preco?, cta?}        (sempre dourado; preco troca a linha 01,
+                                             padrão PRECO_PADRAO abaixo; cta = [texto, apoio],
+                                             padrão ["showframe.com.br", "link na bio"])
 Em titulo e texto, *palavra* vira destaque em Instrument Serif itálico.
 Gera <pasta_saida>/<id>/01.jpg, 02.jpg ...
 
@@ -242,13 +243,14 @@ def slide_html(sl, tema, idx, total, fcss):
                 '<div class="ilu">Tela ilustrativa · perfil fictício</div></div>')
         body += "</div>" + phone(sl.get("tela", "perfil")) + "<div>"
     elif tipo == "fundador":
+        cta = sl.get("cta") or ["showframe.com.br", "link na bio"]
         lead = f'<div class="lead">{rich(sl.get("chamada"))}</div>' if sl.get("chamada") else ""
         body = (f'{lead}<div class="ttl">Seja um dos<br>50 fundadores</div><ul>'
                 f'<li><b>01</b><span>{rich(sl.get("preco") or PRECO_PADRAO)}</span></li>'
                 '<li><b>02</b>Selo dourado de fundador, para sempre</li>'
                 '<li><b>03</b>Seus posts na frente nos 6 primeiros meses</li>'
-                '<li><b>04</b>Inscrição grátis, sem cobrança agora</li></ul>'
-                '<div class="cta">showframe.com.br <span>link na bio</span></div>')
+                '<li><b>04</b>Sem cobrança na inscrição</li></ul>'
+                f'<div class="cta">{esc(cta[0])} <span>{esc(cta[1])}</span></div>')
     else:
         raise ValueError(f"tipo desconhecido: {tipo}")
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>{fcss}{CSS}</style></head>

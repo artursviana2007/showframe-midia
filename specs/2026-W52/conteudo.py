@@ -14,18 +14,24 @@ Preço (manual, seção 2): R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90
 Conta do slide "R$ 240": (74,90 - 34,90) x 6 = 240,00.
 
 Coringas "portfolio" e "pos-entrega": mesmos slides, com o preço novo no slide final e legenda com uma ação só.
+
+Revisão de 20/12/2026, à noite (decisões do Artur depois do diagnóstico da Zimm):
+- teste de 4 semanas com 3 posts no feed por semana: o agente faz seg (dor) e qua (prova real);
+  sex 25/12 e dom 27/12 ficam fora do plano (reserva).
+- chamada dos posts do agente: "Manda FUNDADOR no direct" (legenda e slide final).
+- "inscrição grátis" sai: o slide final diz "Sem cobrança na inscrição".
 """
 import json
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 PRECO = "R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90"
-CTA_TOPO = "Fotógrafo ou videomaker? Restam {vagas_restantes} vagas de fundador, link na bio."
-CTA_FIM = "A inscrição de fundador leva 1 minuto, não pede cartão e nada é cobrado agora. Garanta a sua no link da bio."
+CTA_TOPO = "Fotógrafo ou videomaker? Restam {vagas_restantes} vagas de fundador. Manda FUNDADOR no direct."
+CTA_FIM = "Manda FUNDADOR no direct que a gente te explica e passa o link. A inscrição leva 1 minuto, não pede cartão e nada é cobrado agora."
 
 
 def fundador(chamada):
-    return {"tipo": "fundador", "chamada": chamada, "preco": PRECO}
+    return {"tipo": "fundador", "chamada": chamada, "preco": PRECO, "cta": ["Manda FUNDADOR", "no direct"]}
 
 
 def leg(*partes):
@@ -76,14 +82,14 @@ carrosseis = [
    "texto": "Apoiado num canto da mesa, por alguns minutos. Você conversa, ri e esquece que ele está ali. Depois é só separar os melhores trechos."},
   {"tipo": "ponto", "num": "04", "titulo": "Troque de lugar",
    "texto": "Você faz uma foto de todo mundo. Na seguinte, alguém sai e você entra. Não precisa ficar perfeita. Precisa ter você."},
-  fundador("Hoje é dia de família. Quando sobrar 1 minuto, sua vaga está no link da bio.")]},
+  fundador("Hoje é dia de família. Quando sobrar 1 minuto, manda FUNDADOR no direct.")]},
 
  # DOM 27/12 · escuro · Fundador (conversão: as vagas que restam) · 6 slides
  {"id": "2026-12-27-em-janeiro-eu-resolvo", "tema": "escuro", "slides": [
   {"tipo": "capa", "kicker": "Último domingo de 2026", "titulo": "“Em *janeiro* eu resolvo isso.”",
    "sub": "Portfólio, preço, agenda. A lista de janeiro já está cheia. Este item dá para riscar hoje."},
   {"tipo": "ponto", "num": "1 min", "titulo": "É o tempo da inscrição",
-   "texto": "Nome, contato, cidade e o que você faz. Não pede cartão e nada é cobrado agora."},
+   "texto": "Nome, contato, cidade e o que você faz. Não pede cartão e não tem cobrança na inscrição."},
   {"tipo": "ponto", "num": "50", "titulo": "vagas, edição única",
    "texto": "Em 20/12, 22 já estavam ocupadas. Depois da 50ª, a inscrição no site vira lista de espera."},
   {"tipo": "ponto", "num": "R$ 240", "titulo": "a menos em 6 meses",
@@ -167,6 +173,8 @@ for p in posts:
     assert len(tags) == 5 and "#showframe" in tags, p["id"]
     assert len(linha1) <= 125, (p["id"], len(linha1))
     assert "{vagas_restantes}" in p["legenda"], p["id"]
+    assert "link da bio" not in p["legenda"] and "link na bio" not in p["legenda"] and "grátis" not in p["legenda"], p["id"]
+    assert p["legenda"].count("Manda FUNDADOR no direct") == 2, p["id"]
     print(p["id"], "| linha 1:", len(linha1), "| legenda:", len(p["legenda"]))
 for c in carrosseis:
     assert c["slides"][-1]["tipo"] == "fundador", c["id"]
