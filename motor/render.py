@@ -26,7 +26,7 @@ ACC = {"escuro": "#E8B94A", "claro": "#A87A1E", "ouro": "#080705"}
 
 # Linha de preço do slide de fundador. Preço do manual (seção 2). Se o preço mudar,
 # passe "preco" no slide de fundador da spec ou troque aqui depois da confirmação do Artur.
-PRECO_PADRAO = "R$ 35/mês nos 6 primeiros meses, depois R$ 69,90"
+PRECO_PADRAO = "R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90"
 
 def esc(s):
     return html.escape(str(s or ""))

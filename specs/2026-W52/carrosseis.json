@@ -1,0 +1,279 @@
+[
+ {
+  "id": "2026-12-21-cliente-sumiu",
+  "tema": "claro",
+  "slides": [
+   {
+    "tipo": "capa",
+    "kicker": "Cliente sumido",
+    "titulo": "“Vou ver aqui em casa e te *falo*.”",
+    "sub": "E nunca mais respondeu. 3 mensagens para copiar e retomar a conversa sem parecer cobrança."
+   },
+   {
+    "tipo": "ponto",
+    "num": "01",
+    "titulo": "Depois de 2 dias, ajude a decidir",
+    "texto": "“Oi, [nome]! Conseguiram conversar? Se ficou alguma dúvida no orçamento, me fala que eu explico por aqui.” Curta, gentil e sem pressão."
+   },
+   {
+    "tipo": "ponto",
+    "num": "02",
+    "titulo": "Depois de 1 semana, dê um prazo",
+    "texto": "“[Nome], sua data ainda está livre. Consigo segurar até [dia]. Depois disso, abro para outros pedidos.” Só mande se for verdade: prazo falso queima a confiança."
+   },
+   {
+    "tipo": "ponto",
+    "num": "03",
+    "titulo": "Por último, deixe a porta aberta",
+    "texto": "“Imagino que vocês tenham seguido por outro caminho, e tudo bem! Se precisar para outro evento, é só me chamar.” Depois disso, pare de insistir. A conversa termina bem."
+   },
+   {
+    "tipo": "fundador",
+    "chamada": "No Showframe, o cliente aceita, recusa ou faz uma contraproposta no próprio chat.",
+    "preco": "R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-23-so-filmo",
+  "tema": "escuro",
+  "slides": [
+   {
+    "tipo": "capa",
+    "kicker": "Números reais",
+    "titulo": "“Eu só *filmo*. Tem lugar pra mim?”",
+    "sub": "Contamos o que cada fundador marcou na inscrição, até 20/12/2026. Sem nomes, só os números."
+   },
+   {
+    "tipo": "ponto",
+    "num": "18",
+    "titulo": "dos 22 fundadores trabalham com vídeo",
+    "texto": "É o que cada um marcou na inscrição. Quem só fotografa é a menor parte do grupo."
+   },
+   {
+    "tipo": "lista",
+    "titulo": "O que os 22 *fazem*",
+    "itens": [
+     {
+      "rotulo": "13 fazem",
+      "texto": "Foto e vídeo"
+     },
+     {
+      "rotulo": "5 fazem",
+      "texto": "Só vídeo"
+     },
+     {
+      "rotulo": "4 fazem",
+      "texto": "Só foto"
+     }
+    ],
+    "nota": "Inscrições de fundador em 20/12/2026: 22 de 50, em 10 estados."
+   },
+   {
+    "tipo": "lista",
+    "titulo": "No seu perfil, o cliente *encontra*",
+    "itens": [
+     {
+      "rotulo": "Portfólio",
+      "texto": "Seus trabalhos, com a sua cara."
+     },
+     {
+      "rotulo": "Serviços",
+      "texto": "O que você faz e o que inclui."
+     },
+     {
+      "rotulo": "Preços",
+      "texto": "Quanto custa, logo de cara."
+     },
+     {
+      "rotulo": "Avaliações",
+      "texto": "De quem já te contratou."
+     }
+    ],
+    "nota": "Ele chega pela busca: cidade do evento, estilo e tipo de evento."
+   },
+   {
+    "tipo": "fundador",
+    "chamada": "Filma, fotografa ou faz os dois? A inscrição leva 1 minuto e não pede cartão.",
+    "preco": "R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-cade-voce-na-foto",
+  "tema": "claro",
+  "slides": [
+   {
+    "tipo": "capa",
+    "kicker": "Natal",
+    "titulo": "“Cadê *você* na foto da família?”",
+    "sub": "“Eu tava fotografando.” Todo ano é igual. 4 jeitos de sair de trás da câmera ainda hoje."
+   },
+   {
+    "tipo": "ponto",
+    "num": "01",
+    "titulo": "Temporizador e uma estante",
+    "texto": "Apoie a câmera ou o celular em algo firme, na altura dos olhos. Ligue o temporizador de 10 segundos e faça várias seguidas: alguém sempre pisca."
+   },
+   {
+    "tipo": "ponto",
+    "num": "02",
+    "titulo": "Deixe pronto e entregue a câmera",
+    "texto": "Acerte luz, foco e enquadramento. Passe para alguém e peça uma coisa só: “aperta várias vezes, sem sair do lugar”."
+   },
+   {
+    "tipo": "ponto",
+    "num": "03",
+    "titulo": "Deixe o celular filmando",
+    "texto": "Apoiado num canto da mesa, por alguns minutos. Você conversa, ri e esquece que ele está ali. Depois é só separar os melhores trechos."
+   },
+   {
+    "tipo": "ponto",
+    "num": "04",
+    "titulo": "Troque de lugar",
+    "texto": "Você faz uma foto de todo mundo. Na seguinte, alguém sai e você entra. Não precisa ficar perfeita. Precisa ter você."
+   },
+   {
+    "tipo": "fundador",
+    "chamada": "Hoje é dia de família. Quando sobrar 1 minuto, sua vaga está no link da bio.",
+    "preco": "R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-27-em-janeiro-eu-resolvo",
+  "tema": "escuro",
+  "slides": [
+   {
+    "tipo": "capa",
+    "kicker": "Último domingo de 2026",
+    "titulo": "“Em *janeiro* eu resolvo isso.”",
+    "sub": "Portfólio, preço, agenda. A lista de janeiro já está cheia. Este item dá para riscar hoje."
+   },
+   {
+    "tipo": "ponto",
+    "num": "1 min",
+    "titulo": "É o tempo da inscrição",
+    "texto": "Nome, contato, cidade e o que você faz. Não pede cartão e nada é cobrado agora."
+   },
+   {
+    "tipo": "ponto",
+    "num": "50",
+    "titulo": "vagas, edição única",
+    "texto": "Em 20/12, 22 já estavam ocupadas. Depois da 50ª, a inscrição no site vira lista de espera."
+   },
+   {
+    "tipo": "ponto",
+    "num": "R$ 240",
+    "titulo": "a menos em 6 meses",
+    "texto": "O plano Pro custa R$ 74,90/mês. Fundador paga R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90. A assinatura só acontece no app, no lançamento, se você quiser."
+   },
+   {
+    "tipo": "ponto",
+    "num": "2027",
+    "titulo": "O app chega no início do ano",
+    "texto": "Fundador fica sabendo antes do público e tem acesso antecipado à primeira versão."
+   },
+   {
+    "tipo": "fundador",
+    "chamada": "Um item a menos na lista de janeiro. A inscrição só reserva a sua vaga.",
+    "preco": "R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90"
+   }
+  ]
+ },
+ {
+  "id": "coringa-portfolio",
+  "tema": "claro",
+  "slides": [
+   {
+    "tipo": "capa",
+    "kicker": "Portfólio",
+    "titulo": "O que colocar no portfólio *(e o que tirar)*",
+    "sub": "Seu portfólio atrai o tipo de trabalho que ele mostra."
+   },
+   {
+    "tipo": "ponto",
+    "num": "01",
+    "titulo": "Tire as fotos repetidas",
+    "texto": "Dez fotos parecidas do mesmo evento cansam. Fique com as duas ou três melhores de cada trabalho."
+   },
+   {
+    "tipo": "ponto",
+    "num": "02",
+    "titulo": "Tire o que você não quer mais fazer",
+    "texto": "Se não quer mais fotografar aniversário infantil, não mostre aniversário infantil."
+   },
+   {
+    "tipo": "ponto",
+    "num": "03",
+    "titulo": "Coloque o melhor primeiro",
+    "texto": "A primeira linha decide se a pessoa continua olhando. Comece pelo trabalho mais forte."
+   },
+   {
+    "tipo": "ponto",
+    "num": "04",
+    "titulo": "Coloque o contexto",
+    "texto": "Tipo de evento, cidade e um detalhe da história. O cliente se imagina ali."
+   },
+   {
+    "tipo": "tela",
+    "num": "05",
+    "titulo": "Mostre um trabalho inteiro",
+    "texto": "Do começo ao fim de um evento. Mostra que você entrega o dia todo, não só a foto boa.",
+    "tela": "perfil"
+   },
+   {
+    "tipo": "fundador",
+    "chamada": "No Showframe, o portfólio fica junto dos serviços, preços e avaliações, num perfil só.",
+    "preco": "R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90"
+   }
+  ]
+ },
+ {
+  "id": "coringa-pos-entrega",
+  "tema": "escuro",
+  "slides": [
+   {
+    "tipo": "capa",
+    "kicker": "Pós-entrega",
+    "titulo": "Entregou o trabalho? Mande *estas 5 coisas*",
+    "sub": "É aqui que nasce a próxima indicação."
+   },
+   {
+    "tipo": "ponto",
+    "num": "01",
+    "titulo": "Um obrigado de verdade",
+    "texto": "Curto e pessoal. Cite um momento do dia que você lembra."
+   },
+   {
+    "tipo": "ponto",
+    "num": "02",
+    "titulo": "Como baixar e guardar",
+    "texto": "Explique o link e o prazo, e peça para salvar em mais de um lugar."
+   },
+   {
+    "tipo": "ponto",
+    "num": "03",
+    "titulo": "Um pedido de avaliação",
+    "texto": "Com o link pronto. Quanto mais fácil, mais gente avalia."
+   },
+   {
+    "tipo": "ponto",
+    "num": "04",
+    "titulo": "Um pedido de indicação",
+    "texto": "“Se alguém perguntar por fotógrafo, pode passar meu contato.” Simples assim."
+   },
+   {
+    "tipo": "ponto",
+    "num": "05",
+    "titulo": "Um lembrete para o futuro",
+    "texto": "Aniversário de casamento, gestação, formatura. Anote a data e chame de novo."
+   },
+   {
+    "tipo": "fundador",
+    "chamada": "No Showframe, o cliente avalia depois da entrega e a nota aparece no seu perfil.",
+    "preco": "R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90"
+   }
+  ]
+ }
+]
