@@ -1,35 +1,125 @@
 [
  {
-  "id": "2026-12-21-cliente-sumiu",
+  "id": "2026-12-21-joao-cap1",
   "tema": "claro",
   "slides": [
    {
-    "tipo": "capa",
-    "kicker": "Cliente sumido",
-    "titulo": "“Vou ver aqui em casa e te *falo*.”",
-    "sub": "E nunca mais respondeu. 3 mensagens para copiar e retomar a conversa sem parecer cobrança."
+    "tipo": "conversa",
+    "kicker": "A história do João · capítulo 1",
+    "grande": true,
+    "bolhas": [
+     {
+      "lado": "in",
+      "nome": "Camila",
+      "texto": "Amei teu trabalho! E quanto fica?",
+      "hora": "21:47"
+     }
+    ],
+    "titulo": "O João leu, travou e deixou pra *depois*.",
+    "nota": "Personagem fictício. A história é de muita gente."
    },
    {
-    "tipo": "ponto",
-    "num": "01",
-    "titulo": "Depois de 2 dias, ajude a decidir",
-    "texto": "“Oi, [nome]! Conseguiram conversar? Se ficou alguma dúvida no orçamento, me fala que eu explico por aqui.” Curta, gentil e sem pressão."
+    "tipo": "frase",
+    "texto": "Dia 27. Aluguel vence dia 5. *R$ 1.280* na conta.",
+    "assinatura": "Onde o João estava no capítulo 0"
    },
    {
-    "tipo": "ponto",
-    "num": "02",
-    "titulo": "Depois de 1 semana, dê um prazo",
-    "texto": "“[Nome], sua data ainda está livre. Consigo segurar até [dia]. Depois disso, abro para outros pedidos.” Só mande se for verdade: prazo falso queima a confiança."
+    "tipo": "conversa",
+    "titulo": "Ele quase mandou *isso*.",
+    "bolhas": [
+     {
+      "lado": "out",
+      "texto": "Faço por R$ 500, pode ser?",
+      "riscado": true
+     }
+    ],
+    "texto": "Um valor chutado no aperto. Ele nem sabia quanto aquele trabalho custava pra ele."
    },
    {
-    "tipo": "ponto",
-    "num": "03",
-    "titulo": "Por último, deixe a porta aberta",
-    "texto": "“Imagino que vocês tenham seguido por outro caminho, e tudo bem! Se precisar para outro evento, é só me chamar.” Depois disso, pare de insistir. A conversa termina bem."
+    "tipo": "tela",
+    "num": "A saída",
+    "titulo": "Desta vez, ele fez a conta",
+    "texto": "Horas no evento, horas de edição, deslocamento, custos e impostos. O app sugere o preço.",
+    "tela": "calculadora",
+    "dados": {
+     "linhas": [
+      [
+       "Horas no evento",
+       "6 h"
+      ],
+      [
+       "Horas de edição",
+       "10 h"
+      ],
+      [
+       "Valor da hora",
+       "R$ 90"
+      ],
+      [
+       "Deslocamento",
+       "R$ 120"
+      ],
+      [
+       "Outros custos",
+       "R$ 80"
+      ],
+      [
+       "Impostos",
+       "R$ 100"
+      ]
+     ],
+     "total": "R$ 1.740"
+    }
+   },
+   {
+    "tipo": "tela",
+    "num": "No chat",
+    "titulo": "E mandou a proposta",
+    "texto": "Valor, data e sinal num lugar só. A Camila aceita, recusa ou faz uma contraproposta.",
+    "tela": "proposta",
+    "dados": {
+     "tipo": "EVENTO · FOTO",
+     "valor": "R$ 1.740",
+     "linhas": [
+      [
+       "Cliente",
+       "Camila"
+      ],
+      [
+       "Data",
+       "Sáb, 23/01/2027"
+      ],
+      [
+       "Duração",
+       "6 horas"
+      ],
+      [
+       "Sinal",
+       "30% · R$ 522"
+      ]
+     ]
+    }
+   },
+   {
+    "tipo": "conversa",
+    "bolhas": [
+     {
+      "lado": "in",
+      "nome": "Camila",
+      "texto": "Fechado! Te mando o sinal amanhã.",
+      "hora": "22:31"
+     },
+     {
+      "lado": "sistema",
+      "texto": "Proposta aceita · 23/01 entrou na agenda"
+     }
+    ],
+    "titulo": "R$ 1.740. Não R$ *500*.",
+    "texto": "Preço com conta não precisa de desculpa. O capítulo 2 vem aí."
    },
    {
     "tipo": "fundador",
-    "chamada": "No Showframe, o cliente aceita, recusa ou faz uma contraproposta no próprio chat.",
+    "chamada": "No Showframe, o preço sai da conta e a proposta vai pelo chat.",
     "preco": "R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90",
     "cta": [
      "Manda FUNDADOR",
@@ -44,15 +134,10 @@
   "slides": [
    {
     "tipo": "capa",
-    "kicker": "Números reais",
+    "kicker": "Números reais · 20/12",
+    "num": "18/22",
     "titulo": "“Eu só *filmo*. Tem lugar pra mim?”",
-    "sub": "Contamos o que cada fundador marcou na inscrição, até 20/12/2026. Sem nomes, só os números."
-   },
-   {
-    "tipo": "ponto",
-    "num": "18",
-    "titulo": "dos 22 fundadores trabalham com vídeo",
-    "texto": "É o que cada um marcou na inscrição. Quem só fotografa é a menor parte do grupo."
+    "sub": "18 dos 22 fundadores trabalham com vídeo. Contamos o que cada um marcou na inscrição, sem nomes."
    },
    {
     "tipo": "lista",
@@ -71,7 +156,13 @@
       "texto": "Só foto"
      }
     ],
-    "nota": "Inscrições de fundador em 20/12/2026: 22 de 50, em 10 estados."
+    "nota": "Inscrições de fundador em 20/12/2026: 22 de 50."
+   },
+   {
+    "tipo": "ponto",
+    "num": "10",
+    "titulo": "estados, nas 5 regiões",
+    "texto": "E 18 dos 22 fundadores são de cidades que não são capital. Contagem de 20/12/2026, sem nomes."
    },
    {
     "tipo": "lista",
@@ -108,87 +199,64 @@
   ]
  },
  {
-  "id": "2026-12-25-cade-voce-na-foto",
+  "id": "2026-12-27-cliente-sumiu",
   "tema": "claro",
   "slides": [
    {
-    "tipo": "capa",
-    "kicker": "Natal",
-    "titulo": "“Cadê *você* na foto da família?”",
-    "sub": "“Eu tava fotografando.” Todo ano é igual. 4 jeitos de sair de trás da câmera ainda hoje."
+    "tipo": "conversa",
+    "kicker": "Cliente sumido",
+    "grande": true,
+    "bolhas": [
+     {
+      "lado": "in",
+      "nome": "Cliente",
+      "texto": "Vou ver aqui em casa e te falo.",
+      "hora": "19:02"
+     },
+     {
+      "lado": "sistema",
+      "texto": "Visualizada · 3 dias sem resposta"
+     }
+    ],
+    "titulo": "E nunca mais *respondeu*?",
+    "texto": "3 mensagens para copiar e retomar a conversa sem parecer cobrança."
    },
    {
-    "tipo": "ponto",
-    "num": "01",
-    "titulo": "Temporizador e uma estante",
-    "texto": "Apoie a câmera ou o celular em algo firme, na altura dos olhos. Ligue o temporizador de 10 segundos e faça várias seguidas: alguém sempre pisca."
+    "tipo": "conversa",
+    "titulo": "Depois de 2 dias, ajude a *decidir*",
+    "bolhas": [
+     {
+      "lado": "out",
+      "texto": "Oi, [nome]! Conseguiram conversar? Se ficou alguma dúvida no orçamento, me fala que eu explico por aqui."
+     }
+    ],
+    "texto": "Curta, gentil e sem pressão."
    },
    {
-    "tipo": "ponto",
-    "num": "02",
-    "titulo": "Deixe pronto e entregue a câmera",
-    "texto": "Acerte luz, foco e enquadramento. Passe para alguém e peça uma coisa só: “aperta várias vezes, sem sair do lugar”."
+    "tipo": "conversa",
+    "titulo": "Depois de 1 semana, dê um *prazo*",
+    "bolhas": [
+     {
+      "lado": "out",
+      "texto": "[Nome], sua data ainda está livre. Consigo segurar até [dia]. Depois disso, abro para outros pedidos."
+     }
+    ],
+    "texto": "Só mande se for verdade: prazo falso queima a confiança."
    },
    {
-    "tipo": "ponto",
-    "num": "03",
-    "titulo": "Deixe o celular filmando",
-    "texto": "Apoiado num canto da mesa, por alguns minutos. Você conversa, ri e esquece que ele está ali. Depois é só separar os melhores trechos."
-   },
-   {
-    "tipo": "ponto",
-    "num": "04",
-    "titulo": "Troque de lugar",
-    "texto": "Você faz uma foto de todo mundo. Na seguinte, alguém sai e você entra. Não precisa ficar perfeita. Precisa ter você."
-   },
-   {
-    "tipo": "fundador",
-    "chamada": "Hoje é dia de família. Quando sobrar 1 minuto, manda FUNDADOR no direct.",
-    "preco": "R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90",
-    "cta": [
-     "Manda FUNDADOR",
-     "no direct"
-    ]
-   }
-  ]
- },
- {
-  "id": "2026-12-27-em-janeiro-eu-resolvo",
-  "tema": "escuro",
-  "slides": [
-   {
-    "tipo": "capa",
-    "kicker": "Último domingo de 2026",
-    "titulo": "“Em *janeiro* eu resolvo isso.”",
-    "sub": "Portfólio, preço, agenda. A lista de janeiro já está cheia. Este item dá para riscar hoje."
-   },
-   {
-    "tipo": "ponto",
-    "num": "1 min",
-    "titulo": "É o tempo da inscrição",
-    "texto": "Nome, contato, cidade e o que você faz. Não pede cartão e não tem cobrança na inscrição."
-   },
-   {
-    "tipo": "ponto",
-    "num": "50",
-    "titulo": "vagas, edição única",
-    "texto": "Em 20/12, 22 já estavam ocupadas. Depois da 50ª, a inscrição no site vira lista de espera."
-   },
-   {
-    "tipo": "ponto",
-    "num": "R$ 240",
-    "titulo": "a menos em 6 meses",
-    "texto": "O plano Pro custa R$ 74,90/mês. Fundador paga R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90. A assinatura só acontece no app, no lançamento, se você quiser."
-   },
-   {
-    "tipo": "ponto",
-    "num": "2027",
-    "titulo": "O app chega no início do ano",
-    "texto": "Fundador fica sabendo antes do público e tem acesso antecipado à primeira versão."
+    "tipo": "conversa",
+    "titulo": "Por último, deixe a porta *aberta*",
+    "bolhas": [
+     {
+      "lado": "out",
+      "texto": "Imagino que vocês tenham seguido por outro caminho, e tudo bem! Se precisar para outro evento, é só me chamar."
+     }
+    ],
+    "texto": "Depois disso, pare de insistir. A conversa termina bem."
    },
    {
     "tipo": "fundador",
-    "chamada": "Um item a menos na lista de janeiro. A inscrição só reserva a sua vaga.",
+    "chamada": "No Showframe, o cliente aceita, recusa ou faz uma contraproposta no próprio chat.",
     "preco": "R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90",
     "cta": [
      "Manda FUNDADOR",
@@ -292,6 +360,90 @@
    {
     "tipo": "fundador",
     "chamada": "No Showframe, o cliente avalia depois da entrega e a nota aparece no seu perfil.",
+    "preco": "R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90",
+    "cta": [
+     "Manda FUNDADOR",
+     "no direct"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "coringa-checklist-evento",
+  "tema": "claro",
+  "slides": [
+   {
+    "tipo": "capa",
+    "kicker": "Dia do evento",
+    "titulo": "“Esqueci a bateria *reserva*.” Nunca mais.",
+    "sub": "Checklist para revisar na véspera de todo trabalho."
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Na *véspera*",
+    "itens": [
+     {
+      "rotulo": "Baterias",
+      "texto": "Todas carregadas, inclusive as reservas"
+     },
+     {
+      "rotulo": "Cartões",
+      "texto": "Vazios, só depois de conferir o backup do último trabalho"
+     },
+     {
+      "rotulo": "Lentes",
+      "texto": "Limpas, e o sensor também"
+     },
+     {
+      "rotulo": "Roteiro",
+      "texto": "Horários, endereço e o contato de quem organiza"
+     }
+    ]
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Na *bolsa*",
+    "itens": [
+     {
+      "rotulo": "Plano B",
+      "texto": "Segundo corpo ou câmera reserva"
+     },
+     {
+      "rotulo": "Extras",
+      "texto": "Cartões, baterias e pilhas do flash"
+     },
+     {
+      "rotulo": "Cuidado",
+      "texto": "Pano de limpeza, carregador e capa de chuva"
+     },
+     {
+      "rotulo": "Você",
+      "texto": "Água, lanche e roupa confortável"
+     }
+    ]
+   },
+   {
+    "tipo": "lista",
+    "titulo": "No *dia*",
+    "itens": [
+     {
+      "rotulo": "Chegada",
+      "texto": "Chegue cedo, veja o local e teste a luz"
+     },
+     {
+      "rotulo": "Momentos",
+      "texto": "Combine os principais com quem organiza"
+     },
+     {
+      "rotulo": "Plano B",
+      "texto": "Chuva, atraso, mudança de local: o que acontece fica combinado antes com o cliente"
+     }
+    ],
+    "nota": "Ninguém decide bem na correria."
+   },
+   {
+    "tipo": "fundador",
+    "chamada": "No Showframe, o pedido chega pelo chat com data e local, e a data entra na agenda quando o cliente aceita.",
     "preco": "R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90",
     "cta": [
      "Manda FUNDADOR",

@@ -7,11 +7,15 @@ Uso:
 posts.json: lista de posts. Cada post:
   {"id": "2026-11-30", "tema": "escuro"|"claro", "slides": [ {...}, ... ]}
 Tipos de slide:
-  capa       {kicker, titulo, sub}
+  capa       {kicker, titulo, sub, num?}     (num: número grande vazado acima do título)
+  conversa   {kicker?, titulo?, bolhas:[{lado: in|out|sistema, texto, nome?, hora?, riscado?}], texto?, nota?}
+             (balões de conversa grandes; serve de capa e de cena da série do João)
   ponto      {num, titulo, texto}
   frase      {texto, assinatura?}
   lista      {titulo, itens:[{rotulo, texto}], nota?}
-  tela       {num?, titulo, texto, tela: busca|chat|proposta|agenda|servicos|perfil}
+  tela       {num?, titulo, texto, tela: busca|chat|proposta|agenda|servicos|perfil|calculadora, dados?}
+             (dados: para proposta {tipo, valor, linhas:[[rotulo, valor]]}; para calculadora
+              {linhas:[[rotulo, valor]], total})
   fundador   {chamada?, preco?, cta?}        (sempre dourado; preco troca a linha 01,
                                              padrão PRECO_PADRAO abaixo; cta = [texto, apoio],
                                              padrão ["showframe.com.br", "link na bio"])
@@ -60,8 +64,8 @@ CSS = """
 *{box-sizing:border-box;margin:0;padding:0}
 body{width:1080px;height:1350px;overflow:hidden}
 .s{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:Manrope,sans-serif;-webkit-font-smoothing:antialiased}
-.escuro{background:#080705;color:#F4EFE6;--acc:#E8B94A;--mut:#A39A8A;--line:rgba(232,185,74,.28);--card:#14110C}
-.claro{background:#F7F3EC;color:#14110C;--acc:#A87A1E;--mut:#6B6255;--line:rgba(168,122,30,.30);--card:#EFE8DC}
+.escuro{background:#080705;color:#F4EFE6;--acc:#E8B94A;--mut:#A39A8A;--line:rgba(232,185,74,.28);--card:#14110C;--bub:#1F1B15}
+.claro{background:#F7F3EC;color:#14110C;--acc:#A87A1E;--mut:#6B6255;--line:rgba(168,122,30,.30);--card:#EFE8DC;--bub:#FFFFFF}
 .ouro{background:#E8B94A;color:#080705;--acc:#080705;--mut:rgba(8,7,5,.72);--line:rgba(8,7,5,.25);--card:rgba(8,7,5,.08)}
 .escuro .glow{position:absolute;inset:0;background:radial-gradient(900px 700px at 85% 8%,rgba(232,185,74,.10),transparent 60%)}
 .claro .glow{position:absolute;inset:0;background:radial-gradient(900px 700px at 85% 8%,rgba(232,185,74,.18),transparent 60%)}
@@ -83,6 +87,26 @@ em{font-family:Instrument,serif;font-style:italic;font-weight:400;color:var(--ac
 .capa .ttl em{font-size:1.08em}
 .capa .sub{font-size:38px;line-height:1.35;color:var(--mut);margin-top:40px;font-weight:600;max-width:820px}
 .capa .rule{height:4px;width:120px;background:var(--acc);margin-top:48px}
+.capa .cnum{font-family:Bricolage;font-weight:800;font-size:250px;line-height:.85;color:transparent;-webkit-text-stroke:3px var(--acc);letter-spacing:-.04em;margin-top:56px;white-space:nowrap}
+.capa .cnum+.ttl{font-size:92px}
+.conversa .chat{display:flex;flex-direction:column;gap:22px;margin:auto 0}
+.conversa .chat.grande .bub{font-size:58px;padding:36px 44px;border-radius:52px}
+.conversa .chat.grande .bub .who{font-size:30px}.conversa .chat.grande .bub .hr{font-size:26px}
+.conversa .chat.grande .sys{font-size:30px}
+.conversa .kicker+.chat{margin-top:auto}
+.bub{max-width:84%;padding:28px 34px;border-radius:42px;font-size:40px;line-height:1.3;font-weight:600}
+.bub.in{align-self:flex-start;background:var(--bub);border-bottom-left-radius:10px}
+.claro .bub.in{box-shadow:0 8px 24px rgba(40,30,10,.10)}
+.escuro .bub.in{border:2px solid rgba(244,239,230,.08)}
+.bub.out{align-self:flex-end;background:#E8B94A;color:#080705;border-bottom-right-radius:10px}
+.bub .who{font-size:25px;font-weight:800;color:var(--acc);margin-bottom:8px;letter-spacing:.02em}
+.bub .hr{font-size:22px;font-weight:700;opacity:.55;margin-top:10px;text-align:right}
+.bub.risc{opacity:.8}.bub.risc .t{text-decoration:line-through;text-decoration-thickness:4px}
+.risc-l{align-self:flex-end;font-size:23px;font-weight:800;color:var(--mut);letter-spacing:.1em;text-transform:uppercase;margin-top:-6px}
+.sys{align-self:center;border:2px solid var(--line);border-radius:999px;padding:12px 28px;font-size:25px;font-weight:800;color:var(--acc);letter-spacing:.03em}
+.conversa .ttl{font-size:84px;margin-top:44px}
+.conversa .txt{font-size:36px;line-height:1.4;font-weight:500;margin-top:24px;opacity:.92;max-width:860px}
+.conversa .cnota{font-size:24px;color:var(--mut);font-weight:700;margin-top:20px;letter-spacing:.03em}
 .ponto .num{font-family:Bricolage;font-weight:800;font-size:230px;line-height:.8;color:transparent;-webkit-text-stroke:3px var(--acc);letter-spacing:-.04em}
 .ponto .ttl{font-size:76px;margin-top:auto}
 .ponto .txt{font-size:39px;line-height:1.42;font-weight:500;margin-top:36px;color:inherit;opacity:.92;max-width:840px}
@@ -171,7 +195,8 @@ document.fonts.ready.then(()=>{
 });
 """
 
-def phone(kind):
+def phone(kind, dados=None):
+    dados = dados or {}
     sb = '<div class="island"></div><div class="sb"><span>9:41</span><span>●●● 5G</span></div>'
     davi = ('<div class="pr"><div class="av">DP</div><div><div class="nm">Davi Portela <span class="badge">FUNDADOR</span></div>'
             '<div class="meta">Foto e vídeo · Belo Horizonte, MG</div></div></div>')
@@ -188,6 +213,18 @@ def phone(kind):
                  '<div class="bb out">Oi! Tenho sim 😊 Me conta como você imagina o dia que eu já te mando a proposta.<div class="hm" style="color:rgba(8,7,5,.6)">19:04</div></div>'
                  '<div class="bb in">Cerimônia às 16h e festa no mesmo lugar. Queria foto e vídeo.<div class="hm">19:06</div></div></div>'
                  '<div class="inp" style="position:absolute;left:30px;right:30px;bottom:40px;font-size:21px;color:#7E7566">Escreva uma mensagem…</div>')
+    elif kind == "proposta" and dados:
+        kv = "".join(f'<div class="kv"{" style=\'border:0\'" if i == len(dados["linhas"]) - 1 else ""}><span>{esc(a)}</span><span>{esc(b)}</span></div>'
+                     for i, (a, b) in enumerate(dados["linhas"]))
+        inner = (f'{sb}<div class="app-h">Proposta</div><div class="card"><div class="meta" style="font-weight:800;letter-spacing:.08em">{esc(dados["tipo"])}</div>'
+                 f'<div class="big">{esc(dados["valor"])}</div>{kv}'
+                 '<div class="row2"><div class="btn">Aceitar</div><div class="btn gh">Negociar</div><div class="btn gh">Recusar</div></div></div>'
+                 '<div class="meta" style="padding:6px 10px;line-height:1.4">O pagamento é combinado entre vocês. A proposta registra o valor e o sinal.</div>')
+    elif kind == "calculadora":
+        kv = "".join(f'<div class="kv"><span>{esc(a)}</span><span>{esc(b)}</span></div>' for a, b in dados["linhas"])
+        inner = (f'{sb}<div class="app-h">Calculadora de preço</div><div class="card">'
+                 f'<div class="meta" style="font-weight:800;letter-spacing:.08em">PREÇO SUGERIDO</div><div class="big">{esc(dados["total"])}</div>{kv}'
+                 '<div class="btn" style="margin-top:16px">Usar na proposta</div></div>')
     elif kind == "proposta":
         inner = (f'{sb}<div class="app-h">Proposta</div><div class="card"><div class="meta" style="font-weight:800;letter-spacing:.08em">CASAMENTO · FOTO E VÍDEO</div>'
                  '<div class="big">R$ 4.800</div>'
@@ -226,7 +263,25 @@ def slide_html(sl, tema, idx, total, fcss):
     go = '<span class="go">arrasta →</span>' if idx == 1 and total > 1 else ""
     if tipo == "capa":
         k = f'<div class="kicker">{esc(sl.get("kicker"))}</div>' if sl.get("kicker") else ""
-        body = f'{k}<div class="ttl" data-fit>{rich(sl["titulo"])}</div><div class="sub">{rich(sl.get("sub"))}</div><div class="rule"></div>'
+        n = f'<div class="cnum">{esc(sl["num"])}</div>' if sl.get("num") else ""
+        body = f'{k}{n}<div class="ttl" data-fit>{rich(sl["titulo"])}</div><div class="sub">{rich(sl.get("sub"))}</div><div class="rule"></div>'
+    elif tipo == "conversa":
+        k = f'<div class="kicker">{esc(sl.get("kicker"))}</div>' if sl.get("kicker") else ""
+        bs = ""
+        for b in sl["bolhas"]:
+            if b["lado"] == "sistema":
+                bs += f'<div class="sys">{rich(b["texto"])}</div>'
+                continue
+            who = f'<div class="who">{esc(b["nome"])}</div>' if b.get("nome") else ""
+            hr = f'<div class="hr">{esc(b["hora"])}</div>' if b.get("hora") else ""
+            bs += f'<div class="bub {b["lado"]}{" risc" if b.get("riscado") else ""}">{who}<div class="t">{rich(b["texto"])}</div>{hr}</div>'
+            if b.get("riscado"):
+                bs += '<div class="risc-l">apagou antes de enviar</div>'
+        t = f'<div class="ttl" data-fit>{rich(sl["titulo"])}</div>' if sl.get("titulo") else ""
+        x = f'<div class="txt">{rich(sl["texto"])}</div>' if sl.get("texto") else ""
+        nt = f'<div class="cnota">{rich(sl["nota"])}</div>' if sl.get("nota") else ""
+        g = " grande" if sl.get("grande") else ""
+        body = f'{k}<div class="chat{g}">{bs}</div>{t}{x}{nt}'
     elif tipo == "ponto":
         body = (f'<div class="num">{esc(sl.get("num"))}</div><div class="ttl" data-fit>{rich(sl["titulo"])}</div>'
                 f'<div class="txt">{rich(sl.get("texto"))}</div>')
@@ -241,7 +296,7 @@ def slide_html(sl, tema, idx, total, fcss):
         st = f'<div class="step">{esc(sl["num"])}</div>' if sl.get("num") else ""
         body = (f'<div class="top">{st}<div class="ttl">{rich(sl["titulo"])}</div><div class="txt">{rich(sl.get("texto"))}</div>'
                 '<div class="ilu">Tela ilustrativa · perfil fictício</div></div>')
-        body += "</div>" + phone(sl.get("tela", "perfil")) + "<div>"
+        body += "</div>" + phone(sl.get("tela", "perfil"), sl.get("dados")) + "<div>"
     elif tipo == "fundador":
         cta = sl.get("cta") or ["showframe.com.br", "link na bio"]
         lead = f'<div class="lead">{rich(sl.get("chamada"))}</div>' if sl.get("chamada") else ""
