@@ -19,7 +19,8 @@ Tipos:
   bolha    {titulo, bolha, texto?}
   numero   {numero, titulo, texto?}
   conta    {titulo, linhas:[[rotulo, valor], ...], total:[rotulo, valor], texto?}   (visual de recibo)
-  imagem   {arquivo}   (usa uma arte pronta 1080x1350, sem mexer)
+  colunas  {titulo, colunas:[[rotulo, valor, cor?], ...], texto?}   (cor: "alta", "baixa" ou nada)
+  imagem   {arquivo, seta?}   (usa uma arte pronta 1080x1350; seta=true só acrescenta o "arrasta")
 Em titulo, texto e destaque, *palavra* vira destaque em Instrument Serif itálico; em texto, **palavra** vira negrito.
 Gera <pasta_saida>/<id>/01.jpg, 02.jpg ...
 """
@@ -27,10 +28,10 @@ import argparse, html, json, os, re, shutil
 from pathlib import Path
 
 FUNDOS = {
-    "ouro":   dict(bg="#E8B84A", ink="#120D07", acc="#7A2E12", mut="rgba(18,13,7,.74)", bloco="#120D07", blocot="#E8B84A", bolha="#FEFDF8"),
-    "branco": dict(bg="#FEFDF8", ink="#17140D", acc="#94690F", mut="rgba(23,20,13,.72)", bloco="#17140D", blocot="#E8B84A", bolha="#EFE7D8"),
-    "creme":  dict(bg="#F4EEE2", ink="#17140D", acc="#94690F", mut="rgba(23,20,13,.70)", bloco="#17140D", blocot="#E8B84A", bolha="#FFFFFF"),
-    "preto":  dict(bg="#0C0C0C", ink="#F5F0E6", acc="#E8B84A", mut="rgba(245,240,230,.78)", bloco="#E8B84A", blocot="#120D07", bolha="#FEFDF8"),
+    "ouro":   dict(num="#120D07", bg="#E8B84A", ink="#120D07", acc="#7A2E12", mut="rgba(18,13,7,.74)", bloco="#120D07", blocot="#E8B84A", bolha="#FEFDF8"),
+    "branco": dict(num="#E8B84A", bg="#FEFDF8", ink="#17140D", acc="#94690F", mut="rgba(23,20,13,.72)", bloco="#17140D", blocot="#E8B84A", bolha="#EFE7D8"),
+    "creme":  dict(num="#17140D", bg="#F4EEE2", ink="#17140D", acc="#94690F", mut="rgba(23,20,13,.70)", bloco="#17140D", blocot="#E8B84A", bolha="#FFFFFF"),
+    "preto":  dict(num="#E8B84A", bg="#0C0C0C", ink="#F5F0E6", acc="#E8B84A", mut="rgba(245,240,230,.78)", bloco="#E8B84A", blocot="#120D07", bolha="#FEFDF8"),
 }
 
 
@@ -75,8 +76,8 @@ em{font-family:Instrument,serif;font-style:italic;font-weight:400;color:var(--ac
 .x{font-size:43px;line-height:1.42;font-weight:500;margin-top:44px}
 .x b{font-weight:800}
 .x em{font-size:1.12em}
-.n{font-family:Bricolage;font-weight:800;font-size:236px;line-height:.86;letter-spacing:-.045em;margin:66px 0 6px;white-space:nowrap}
-.numero .n{font-size:420px;margin:14px 0 40px;color:var(--acc)}
+.n{font-family:Bricolage;font-weight:800;font-size:236px;line-height:.86;letter-spacing:-.045em;margin:66px 0 6px;white-space:nowrap;color:var(--num)}
+.numero .n{font-size:420px;margin:14px 0 40px}
 .numero h1{font-size:86px;line-height:1.06}
 .numero .x{font-size:40px;margin-top:30px;color:var(--mut)}
 .bars{margin-top:78px;display:flex;flex-direction:column;gap:42px}
@@ -84,6 +85,12 @@ em{font-family:Instrument,serif;font-style:italic;font-weight:400;color:var(--ac
 .bars .l{display:flex;align-items:center;gap:28px}
 .bars i{display:block;height:100px;background:var(--ink);border-radius:10px;flex:none}
 .bars .v{font-family:Bricolage;font-weight:800;font-size:66px;letter-spacing:-.02em;white-space:nowrap}
+.cols{flex:1;min-height:0;margin-top:40px;display:flex;gap:12px;align-items:stretch}
+.cols div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;text-align:center;font-weight:800;font-size:25px}
+.cols i{display:block;margin:12px 0 10px;border-radius:10px;background:#CFC4B0;flex:none}
+.cols .alta i{background:#E8B84A}.cols .baixa i{background:#B3291B}
+.cols span{font-size:27px;font-weight:700}
+.colunas .x{margin-top:26px}
 .rows{margin-top:56px}
 .rows div{border-top:3px solid var(--ink);padding:27px 0 30px}
 .rows b{display:block;font-family:Bricolage;font-weight:800;font-size:50px;line-height:1.12;letter-spacing:-.012em}
@@ -97,13 +104,15 @@ em{font-family:Instrument,serif;font-style:italic;font-weight:400;color:var(--ac
 .rec .t{border-top:5px dashed #17140D;margin-top:20px;padding-top:22px;align-items:flex-end;font-size:44px;line-height:1.1}
 .rec .t span:last-child{font-family:Bricolage;font-weight:800;font-size:124px;line-height:.92;letter-spacing:-.03em}
 .dq{font-size:45px;line-height:1.34;font-weight:800;margin-top:auto;padding-top:26px}
+.preto .dq{color:var(--acc)}
 .cta{margin-top:auto;background:var(--bloco);color:var(--blocot);border-radius:32px;padding:38px 46px}
 .cta b{display:block;font-family:Bricolage;font-weight:800;font-size:58px;line-height:1.08;letter-spacing:-.018em}
 .cta span{display:block;font-size:31px;font-weight:700;margin-top:10px;opacity:.92}
 .f{font-size:26px;line-height:1.34;font-weight:500;color:var(--mut);margin-top:30px}
 .r0{display:flex;justify-content:space-between;align-items:center;margin-top:26px;font-size:27px;font-weight:600;color:var(--mut)}
 .r0 b{color:var(--ink);font-weight:800}
-.img{width:1080px;height:1350px;display:block}
+.img{position:absolute;inset:0;width:1080px;height:1350px}
+.sobre{position:absolute;right:72px;bottom:46px;font-size:27px;font-weight:800;color:#120D07}
 """
 
 FIT_JS = """
@@ -133,6 +142,11 @@ def slide_html(sl, fundo, idx, total, fcss):
         m = h1 + '<div class="bars">' + "".join(
             f'<div><div class="r">{esc(r)}</div><div class="l"><i style="width:{round(600 * v / topo)}px"></i><span class="v">{rich(tx)}</span></div></div>'
             for r, v, tx in sl["barras"]) + "</div>" + x
+    elif t == "colunas":
+        topo = max(c[1] for c in sl["colunas"])
+        m = h1 + '<div class="cols">' + "".join(
+            f'<div class="{esc(c[2]) if len(c) > 2 else ""}">{str(c[1]).replace(".", ",")}<i style="height:{round(620 * c[1] / topo)}px"></i><span>{esc(c[0])}</span></div>'
+            for c in sl["colunas"]) + "</div>" + x
     elif t == "linhas":
         m = h1 + '<div class="rows">' + "".join(f"<div><b>{rich(a)}</b><span>{rich(b)}</span></div>" for a, b in sl["itens"]) + "</div>" + x
     elif t == "texto":
@@ -151,7 +165,7 @@ def slide_html(sl, fundo, idx, total, fcss):
     f = f'<div class="f">{rich(sl["fonte"])}</div>' if sl.get("fonte") else ""
     go = "<b>arrasta →</b>" if idx < total and not sl.get("sem_seta") else ""
     return (f'<!doctype html><html><head><meta charset="utf-8"><style>{fcss}{CSS}</style></head><body>'
-            f'<div class="s {t}" style="{vs}"><div class="b"><div class="m">{m}</div>{f}<div class="r0"><span>@showwframe</span>{go}</div></div></div>'
+            f'<div class="s {t} {sl.get("fundo") or fundo}" style="{vs}"><div class="b"><div class="m">{m}</div>{f}<div class="r0"><span>@showwframe</span>{go}</div></div></div>'
             f"<script>{FIT_JS}</script></body></html>")
 
 
@@ -177,11 +191,15 @@ def main():
             tot = len(post["slides"])
             for i, sl in enumerate(post["slides"], 1):
                 alvo = d / f"{i:02d}.jpg"
-                if sl["tipo"] == "imagem":
+                if sl["tipo"] == "imagem" and not sl.get("seta"):
                     shutil.copy2(base / sl["arquivo"], alvo)
                     continue
                 h = d / f"{i:02d}.html"
-                h.write_text(slide_html(sl, post["fundo"], i, tot, fcss), encoding="utf-8")
+                if sl["tipo"] == "imagem":
+                    h.write_text(f'<!doctype html><meta charset="utf-8"><style>{fcss}{CSS}</style><div class="s"><img class="img" src="{(base / sl["arquivo"]).as_uri()}">'
+                                 f'<b class="sobre">arrasta →</b></div><script>{FIT_JS}</script>', encoding="utf-8")
+                else:
+                    h.write_text(slide_html(sl, post["fundo"], i, tot, fcss), encoding="utf-8")
                 pg.goto(h.resolve().as_uri())
                 pg.wait_for_selector("body[data-ready='1']", timeout=15000)
                 sobra = int(pg.get_attribute("body", "data-sobra") or 0)

@@ -4,24 +4,123 @@
   "fundo": "branco",
   "slides": [
    {
-    "tipo": "imagem",
-    "arquivo": "arte/casamento-1.jpg"
+    "tipo": "capa",
+    "titulo": "O Brasil tem *4 meses* que concentram casamento",
+    "numero": "4 em 10",
+    "texto": "casamentos registrados acontecem entre setembro e dezembro. O que vender de janeiro a abril.",
+    "fonte": "Fonte: IBGE, Estatísticas do Registro Civil 2025 (divulgadas em 9/12/2026)."
    },
    {
-    "tipo": "imagem",
-    "arquivo": "arte/casamento-2.jpg"
+    "tipo": "colunas",
+    "titulo": "Casamentos por mês, *em mil*",
+    "colunas": [
+     [
+      "Jan",
+      67.8
+     ],
+     [
+      "Fev",
+      63.0,
+      "baixa"
+     ],
+     [
+      "Mar",
+      64.6
+     ],
+     [
+      "Abr",
+      71.5
+     ],
+     [
+      "Mai",
+      83.2
+     ],
+     [
+      "Jun",
+      74.2
+     ],
+     [
+      "Jul",
+      82.3
+     ],
+     [
+      "Ago",
+      75.1
+     ],
+     [
+      "Set",
+      88.5,
+      "alta"
+     ],
+     [
+      "Out",
+      95.9,
+      "alta"
+     ],
+     [
+      "Nov",
+      97.1,
+      "alta"
+     ],
+     [
+      "Dez",
+      103.7,
+      "alta"
+     ]
+    ],
+    "texto": "Dezembro teve 103,7 mil. Fevereiro, 63 mil: 39% a menos.",
+    "fonte": "Fonte: IBGE, Estatísticas do Registro Civil 2025 (divulgadas em 9/12/2026)."
    },
    {
-    "tipo": "imagem",
-    "arquivo": "arte/casamento-3.jpg"
+    "tipo": "texto",
+    "titulo": "Pra quem fecha 6 meses antes, *a temporada começa em março*",
+    "paragrafos": [
+     "Casamento de setembro começa a ser fechado bem antes. Olha no teu histórico: quantos meses antes o casal costuma te chamar?",
+     "Conta esse tempo pra trás a partir de setembro. É aí que teu portfólio de casamento precisa estar em dia."
+    ],
+    "fonte": "O prazo de 6 meses é um exemplo. Usa o teu."
    },
    {
-    "tipo": "imagem",
-    "arquivo": "arte/casamento-4.jpg"
+    "tipo": "linhas",
+    "titulo": "O que vender *nos meses fracos*",
+    "itens": [
+     [
+      "Janeiro",
+      "Ensaio de férias e de família, com entrega rápida."
+     ],
+     [
+      "Fevereiro",
+      "Foto pra negócio: quem começa o ano precisa de imagem nova."
+     ],
+     [
+      "Março",
+      "Ensaio de casal pra quem casa no fim do ano."
+     ],
+     [
+      "Abril",
+      "Dia das Mães: divulga antes, fotografa antes."
+     ]
+    ],
+    "fonte": "Sugestões nossas, a partir dos meses com menos casamentos."
    },
    {
-    "tipo": "imagem",
-    "arquivo": "arte/casamento-5.jpg"
+    "tipo": "linhas",
+    "titulo": "Faz a tua *conta de 10 minutos*",
+    "itens": [
+     [
+      "Lista teus trabalhos de 2026",
+      "Só mês e valor."
+     ],
+     [
+      "Marca os 3 meses mais vazios",
+      "São esses que precisam de um plano."
+     ],
+     [
+      "Escolhe um serviço pra cada um",
+      "E divulga 6 semanas antes. O de janeiro começa hoje."
+     ]
+    ],
+    "destaque": "Faz ainda esta semana."
    }
   ]
  },
@@ -63,7 +162,8 @@
   "slides": [
    {
     "tipo": "imagem",
-    "arquivo": "arte/fotinho-1.jpg"
+    "arquivo": "arte/fotinho-1.jpg",
+    "seta": true
    },
    {
     "tipo": "conta",
@@ -108,14 +208,14 @@
  },
  {
   "id": "2027-01-04-mei-2027",
-  "fundo": "ouro",
+  "fundo": "branco",
   "slides": [
    {
     "tipo": "capa",
-    "titulo": "Passou de R$ 81 mil em 2026? *Dá pra seguir MEI.*",
+    "titulo": "Passou de R$ 81 mil em 2026? *Talvez dê pra ficar no MEI.*",
     "numero": "29/01",
-    "texto": "é o último dia pra pedir, dependendo de quanto tu faturou. O teto novo é de R$ 110 mil por ano.",
-    "fonte": "Fontes: Lei Complementar 238/2026 e Ministério do Empreendedorismo (gov.br/memp)."
+    "texto": "é o último dia pra pedir, se for o teu caso. O teto novo é de R$ 110 mil por ano.",
+    "fonte": "Fontes: Lei Complementar 238/2026 e Receita Federal (18/12/2026)."
    },
    {
     "tipo": "barras",
@@ -138,7 +238,7 @@
      ]
     ],
     "texto": "Na média, 2027 permite uns R$ 9.166 por mês. Em 2026 eram R$ 6.750.",
-    "fonte": "Fonte: Lei Complementar 238/2026 (planalto.gov.br). O aumento depende da previsão no orçamento da União (art. 3º)."
+    "fonte": "Fonte: Lei Complementar 238/2026 (planalto.gov.br). O aumento depende da previsão no orçamento da União de cada ano (art. 3º)."
    },
    {
     "tipo": "linhas",
@@ -146,19 +246,19 @@
     "itens": [
      [
       "Até R$ 97.200",
-      "Segue MEI em 2027. É automático."
+      "Volta pro MEI sozinho em 1º de janeiro de 2027. Não precisa pedir."
      ],
      [
       "De R$ 97.200 a R$ 110 mil",
-      "Dá pra seguir, mas tem que pedir até 29/01, no Portal do Simples Nacional."
+      "Pode pedir a volta de 4 a 29/01, no Portal do Simples Nacional. O ano de 2026 é acertado fora do MEI."
      ],
      [
       "Mais de R$ 110 mil",
-      "Passou do teto novo. Fala com um contador."
+      "Não entra nessa regra. Fala com um contador."
      ]
     ],
-    "destaque": "Passar do limite ainda pode gerar imposto sobre 2026.",
-    "fonte": "Fonte: gov.br/memp, 17/12/2026. Vale pra quem cumpre as outras regras do MEI. Abriu em 2026? O limite é proporcional aos meses."
+    "destaque": "Só vale pra quem comunicou que passou do limite.",
+    "fonte": "Fontes: Receita Federal (18/12/2026) e gov.br/memp (17/12/2026). Abriu o MEI em 2026? O limite é proporcional aos meses."
    },
    {
     "tipo": "linhas",
@@ -174,11 +274,11 @@
      ],
      [
       "Quanto custa por mês",
-      "Em 2026, R$ 86,05 (INSS e ISS). Muda todo ano com o salário mínimo."
+      "Um valor fixo, o DAS (INSS e ISS). Muda todo ano com o salário mínimo."
      ]
     ],
     "texto": "Faz os dois? Dá pra ter uma ocupação principal e outras secundárias.",
-    "fonte": "Fontes: ccmei.com.br e consultoriarr.com.br, sobre a Resolução CGSN 140/2018."
+    "fonte": "Fonte: Resolução CGSN 140/2018, Anexo XI (via ccmei.com.br e consultoriarr.com.br)."
    },
    {
     "tipo": "linhas",
@@ -186,7 +286,7 @@
     "itens": [
      [
       "Hoje",
-      "Soma o que tu faturou em 2026, com ou sem nota, inclusive sinal e Pix."
+      "Soma o que tu faturou em 2026, com ou sem nota. Passou de R$ 81 mil? Comunica no Portal do Simples."
      ],
      [
       "20 de janeiro",
@@ -194,11 +294,11 @@
      ],
      [
       "29 de janeiro",
-      "Último dia pra pedir pra seguir no MEI, se for o teu caso."
+      "Último dia pra pedir a volta ao MEI, se for o teu caso."
      ]
     ],
     "destaque": "Manda pra um fotógrafo que vive perto do limite.",
-    "fonte": "Fonte: gov.br/memp. Conteúdo informativo. Não substitui um contador."
+    "fonte": "Fontes: gov.br/memp e Receita Federal. Conteúdo informativo. Não substitui um contador."
    }
   ]
  },
@@ -223,8 +323,13 @@
     "arquivo": "arte/respostas-4.jpg"
    },
    {
-    "tipo": "imagem",
-    "arquivo": "arte/respostas-5.jpg"
+    "tipo": "bolha",
+    "titulo": "Copia da legenda e *troca os colchetes*",
+    "bolha": "Oi, [nome]! Faço sim. O [serviço] sai R$ [valor]: [duração], [quantas fotos], entrega em [prazo]. Tenho [data 1] ou [data 2]. Qual fica melhor pra você?",
+    "cta": [
+     "Manda FUNDADOR no direct",
+     "No app da Showframe, que está pra lançar, serviços e preços ficam no seu perfil."
+    ]
    }
   ]
  },
@@ -249,8 +354,11 @@
     "arquivo": "arte/credito-4.jpg"
    },
    {
-    "tipo": "imagem",
-    "arquivo": "arte/credito-5.jpg"
+    "tipo": "bolha",
+    "titulo": "A mensagem *pronta*",
+    "bolha": "Oi, tudo bem? Vi que vocês usaram uma foto minha em [link]. Que bom que gostaram! Ela é de minha autoria e saiu sem crédito. Podem incluir “Foto: [teu nome]” até [data]? Se for uso comercial, me chamem que eu mando o valor da licença. Fico no aguardo!",
+    "texto": "Começa gentil. Muita gente erra sem saber. O texto tá na legenda pra copiar.",
+    "destaque": "Manda pra um amigo que já passou por isso."
    }
   ]
  },
@@ -259,15 +367,18 @@
   "fundo": "ouro",
   "slides": [
    {
-    "tipo": "imagem",
-    "arquivo": "arte/primeiro-1.jpg"
+    "tipo": "numero",
+    "numero": "66%",
+    "titulo": "dos casais australianos fecham com o *primeiro* que responde.",
+    "texto": "Não dá pra viver no celular. Dá pra deixar uma resposta salva que avisa a hora em que tu volta com o valor.",
+    "fonte": "Pesquisa anual da Easy Weddings, 2025. O site não diz quantos casais ouviu."
    },
    {
     "tipo": "bolha",
     "titulo": "Deixa isto *salvo*",
     "bolha": "Oi! Tô em um trabalho agora. Me diz a data, a cidade e o tipo de evento que hoje até as **[hora]** eu te respondo com valor.",
     "texto": "Responder rápido não é dar preço na hora. É mostrar que tu viu.",
-    "destaque": "Só troca a hora antes de mandar."
+    "destaque": "O texto tá na legenda. Só troca a hora."
    },
    {
     "tipo": "linhas",
