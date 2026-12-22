@@ -1,0 +1,294 @@
+[
+ {
+  "id": "2026-12-28-meses-de-casamento",
+  "fundo": "branco",
+  "slides": [
+   {
+    "tipo": "imagem",
+    "arquivo": "arte/casamento-1.jpg"
+   },
+   {
+    "tipo": "imagem",
+    "arquivo": "arte/casamento-2.jpg"
+   },
+   {
+    "tipo": "imagem",
+    "arquivo": "arte/casamento-3.jpg"
+   },
+   {
+    "tipo": "imagem",
+    "arquivo": "arte/casamento-4.jpg"
+   },
+   {
+    "tipo": "imagem",
+    "arquivo": "arte/casamento-5.jpg"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-um-da-a-ideia",
+  "fundo": "preto",
+  "slides": [
+   {
+    "tipo": "imagem",
+    "arquivo": "arte/fundadores-1.jpg"
+   },
+   {
+    "tipo": "imagem",
+    "arquivo": "arte/fundadores-2.jpg"
+   },
+   {
+    "tipo": "imagem",
+    "arquivo": "arte/fundadores-3.jpg"
+   },
+   {
+    "tipo": "imagem",
+    "arquivo": "arte/fundadores-4.jpg"
+   },
+   {
+    "tipo": "numero",
+    "numero": "23",
+    "titulo": "fotógrafos e videomakers já entraram *com a gente*.",
+    "texto": "De 18 cidades e 10 estados, até 22 de dezembro.",
+    "cta": [
+     "Manda FUNDADOR no direct",
+     "Leva 1 minuto e não tem cobrança na inscrição."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2027-01-03-so-uma-fotinho",
+  "fundo": "ouro",
+  "slides": [
+   {
+    "tipo": "imagem",
+    "arquivo": "arte/fotinho-1.jpg"
+   },
+   {
+    "tipo": "conta",
+    "titulo": "E se saiu por *R$ 300*?",
+    "linhas": [
+     [
+      "Valor do job",
+      "R$ 300"
+     ],
+     [
+      "Horas do recibo",
+      "8h20"
+     ]
+    ],
+    "total": [
+     "POR HORA",
+     "R$ 36"
+    ],
+    "destaque": "Antes de gasolina, equipamento, programa e imposto.",
+    "fonte": "Exemplo ilustrativo."
+   },
+   {
+    "tipo": "linhas",
+    "titulo": "Faz a conta do *teu último job*",
+    "itens": [
+     [
+      "Soma todas as horas",
+      "Da primeira mensagem até o link entregue."
+     ],
+     [
+      "Divide o valor pelas horas",
+      "É quanto tu ganhou por hora, antes dos custos."
+     ],
+     [
+      "Olha pro número",
+      "Por esse valor, tu aceitaria o mesmo job amanhã?"
+     ]
+    ],
+    "destaque": "Manda pra quem já ouviu essa frase."
+   }
+  ]
+ },
+ {
+  "id": "2027-01-04-mei-2027",
+  "fundo": "ouro",
+  "slides": [
+   {
+    "tipo": "capa",
+    "titulo": "Passou de R$ 81 mil em 2026? *Dá pra seguir MEI.*",
+    "numero": "29/01",
+    "texto": "é o último dia pra pedir, dependendo de quanto tu faturou. O teto novo é de R$ 110 mil por ano.",
+    "fonte": "Fontes: Lei Complementar 238/2026 e Ministério do Empreendedorismo (gov.br/memp)."
+   },
+   {
+    "tipo": "barras",
+    "titulo": "O limite, *ano a ano*",
+    "barras": [
+     [
+      "2026",
+      81,
+      "R$ 81 mil"
+     ],
+     [
+      "2027",
+      110,
+      "R$ 110 mil"
+     ],
+     [
+      "2028",
+      140,
+      "R$ 140 mil"
+     ]
+    ],
+    "texto": "Na média, 2027 permite uns R$ 9.166 por mês. Em 2026 eram R$ 6.750.",
+    "fonte": "Fonte: Lei Complementar 238/2026 (planalto.gov.br). O aumento depende da previsão no orçamento da União (art. 3º)."
+   },
+   {
+    "tipo": "linhas",
+    "titulo": "Quanto tu faturou *em 2026*?",
+    "itens": [
+     [
+      "Até R$ 97.200",
+      "Segue MEI em 2027. É automático."
+     ],
+     [
+      "De R$ 97.200 a R$ 110 mil",
+      "Dá pra seguir, mas tem que pedir até 29/01, no Portal do Simples Nacional."
+     ],
+     [
+      "Mais de R$ 110 mil",
+      "Passou do teto novo. Fala com um contador."
+     ]
+    ],
+    "destaque": "Passar do limite ainda pode gerar imposto sobre 2026.",
+    "fonte": "Fonte: gov.br/memp, 17/12/2026. Vale pra quem cumpre as outras regras do MEI. Abriu em 2026? O limite é proporcional aos meses."
+   },
+   {
+    "tipo": "linhas",
+    "titulo": "Fotógrafo e filmador *podem ser MEI*",
+    "itens": [
+     [
+      "Fotógrafo(a) independente",
+      "CNAE 7420-0/01"
+     ],
+     [
+      "Filmador(a) independente",
+      "Filmagem de festas e eventos, CNAE 7420-0/04"
+     ],
+     [
+      "Quanto custa por mês",
+      "Em 2026, R$ 86,05 (INSS e ISS). Muda todo ano com o salário mínimo."
+     ]
+    ],
+    "texto": "Faz os dois? Dá pra ter uma ocupação principal e outras secundárias.",
+    "fonte": "Fontes: ccmei.com.br e consultoriarr.com.br, sobre a Resolução CGSN 140/2018."
+   },
+   {
+    "tipo": "linhas",
+    "titulo": "Marca *na agenda*",
+    "itens": [
+     [
+      "Hoje",
+      "Soma o que tu faturou em 2026, com ou sem nota, inclusive sinal e Pix."
+     ],
+     [
+      "20 de janeiro",
+      "Vence o DAS de dezembro, mesmo se tu não faturou no mês."
+     ],
+     [
+      "29 de janeiro",
+      "Último dia pra pedir pra seguir no MEI, se for o teu caso."
+     ]
+    ],
+    "destaque": "Manda pra um fotógrafo que vive perto do limite.",
+    "fonte": "Fonte: gov.br/memp. Conteúdo informativo. Não substitui um contador."
+   }
+  ]
+ },
+ {
+  "id": "2027-01-10-duas-respostas",
+  "fundo": "creme",
+  "slides": [
+   {
+    "tipo": "imagem",
+    "arquivo": "arte/respostas-1.jpg"
+   },
+   {
+    "tipo": "imagem",
+    "arquivo": "arte/respostas-2.jpg"
+   },
+   {
+    "tipo": "imagem",
+    "arquivo": "arte/respostas-3.jpg"
+   },
+   {
+    "tipo": "imagem",
+    "arquivo": "arte/respostas-4.jpg"
+   },
+   {
+    "tipo": "imagem",
+    "arquivo": "arte/respostas-5.jpg"
+   }
+  ]
+ },
+ {
+  "id": "2027-01-11-foto-sem-credito",
+  "fundo": "preto",
+  "slides": [
+   {
+    "tipo": "imagem",
+    "arquivo": "arte/credito-1.jpg"
+   },
+   {
+    "tipo": "imagem",
+    "arquivo": "arte/credito-2.jpg"
+   },
+   {
+    "tipo": "imagem",
+    "arquivo": "arte/credito-3.jpg"
+   },
+   {
+    "tipo": "imagem",
+    "arquivo": "arte/credito-4.jpg"
+   },
+   {
+    "tipo": "imagem",
+    "arquivo": "arte/credito-5.jpg"
+   }
+  ]
+ },
+ {
+  "id": "2027-01-17-primeiro-que-responde",
+  "fundo": "ouro",
+  "slides": [
+   {
+    "tipo": "imagem",
+    "arquivo": "arte/primeiro-1.jpg"
+   },
+   {
+    "tipo": "bolha",
+    "titulo": "Deixa isto *salvo*",
+    "bolha": "Oi! Tô em um trabalho agora. Me diz a data, a cidade e o tipo de evento que hoje até as **[hora]** eu te respondo com valor.",
+    "texto": "Responder rápido não é dar preço na hora. É mostrar que tu viu.",
+    "destaque": "Só troca a hora antes de mandar."
+   },
+   {
+    "tipo": "linhas",
+    "titulo": "Como salvar no *WhatsApp Business*",
+    "itens": [
+     [
+      "Abre Ferramentas comerciais",
+      "No menu do aplicativo. Depois, Respostas rápidas."
+     ],
+     [
+      "Toca no +",
+      "Cola o texto e cria um atalho curto, tipo /oi."
+     ],
+     [
+      "Usa na conversa",
+      "Digita / e escolhe a resposta."
+     ]
+    ],
+    "destaque": "Salva e faz hoje.",
+    "fonte": "Fontes: Canaltech e Zenvia. O caminho pode mudar com a versão do app."
+   }
+  ]
+ }
+]

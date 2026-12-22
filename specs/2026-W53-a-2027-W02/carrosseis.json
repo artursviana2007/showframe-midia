@@ -1,0 +1,72 @@
+[
+ {
+  "id": "2026-12-23-so-filmo",
+  "tema": "escuro",
+  "slides": [
+   {
+    "tipo": "capa",
+    "kicker": "Números reais · 22/12",
+    "num": "19/23",
+    "titulo": "“Eu só *filmo*. Tem lugar pra mim?”",
+    "sub": "19 dos 23 fundadores trabalham com vídeo. Contamos o que cada um marcou na inscrição, sem nomes."
+   },
+   {
+    "tipo": "lista",
+    "titulo": "O que os 23 *fazem*",
+    "itens": [
+     {
+      "rotulo": "13 fazem",
+      "texto": "Foto e vídeo"
+     },
+     {
+      "rotulo": "6 fazem",
+      "texto": "Só vídeo"
+     },
+     {
+      "rotulo": "4 fazem",
+      "texto": "Só foto"
+     }
+    ],
+    "nota": "Inscrições de fundador em 22/12/2026: 23 de 50."
+   },
+   {
+    "tipo": "ponto",
+    "num": "10",
+    "titulo": "estados, nas 5 regiões",
+    "texto": "E 19 dos 23 fundadores são de cidades que não são capital. Contagem de 22/12/2026, sem nomes."
+   },
+   {
+    "tipo": "lista",
+    "titulo": "No seu perfil, o cliente *encontra*",
+    "itens": [
+     {
+      "rotulo": "Portfólio",
+      "texto": "Seus trabalhos, com a sua cara."
+     },
+     {
+      "rotulo": "Serviços",
+      "texto": "O que você faz e o que inclui."
+     },
+     {
+      "rotulo": "Preços",
+      "texto": "Quanto custa, logo de cara."
+     },
+     {
+      "rotulo": "Avaliações",
+      "texto": "De quem já te contratou."
+     }
+    ],
+    "nota": "Ele chega pela busca: cidade do evento, estilo e tipo de evento."
+   },
+   {
+    "tipo": "fundador",
+    "chamada": "Filma, fotografa ou faz os dois? A inscrição leva 1 minuto e não pede cartão.",
+    "preco": "R$ 34,90/mês nos 6 primeiros meses, depois R$ 74,90",
+    "cta": [
+     "Manda FUNDADOR",
+     "no direct"
+    ]
+   }
+  ]
+ }
+]

@@ -198,18 +198,18 @@ document.fonts.ready.then(()=>{
 def phone(kind, dados=None):
     dados = dados or {}
     sb = '<div class="island"></div><div class="sb"><span>9:41</span><span>●●● 5G</span></div>'
-    davi = ('<div class="pr"><div class="av">DP</div><div><div class="nm">Davi Portela <span class="badge">FUNDADOR</span></div>'
+    exemplo = ('<div class="pr"><div class="av">AS</div><div><div class="nm">Alisson Silva <span class="badge">FUNDADOR</span></div>'
             '<div class="meta">Foto e vídeo · Belo Horizonte, MG</div></div></div>')
     if kind == "busca":
         inner = (f'{sb}<div class="app-h">Buscar</div><div class="inp">🔍  Casamento em Belo Horizonte</div>'
                  '<div class="chips"><span class="chip on">Casamento</span><span class="chip">Ensaio</span><span class="chip">Vídeo</span><span class="chip">Evento</span></div>'
-                 f'<div class="card">{davi}<div class="thumbs"><div class="th t1"></div><div class="th t2"></div><div class="th t3"></div></div>'
+                 f'<div class="card">{exemplo}<div class="thumbs"><div class="th t1"></div><div class="th t2"></div><div class="th t3"></div></div>'
                  '<div class="btn">Pedir orçamento</div></div>'
                  '<div class="card"><div class="pr"><div class="av" style="background:#2A251D"></div><div style="flex:1"><div class="sk" style="width:70%"></div><div class="sk" style="width:45%"></div></div></div></div>'
                  '<div class="card"><div class="pr"><div class="av" style="background:#2A251D"></div><div style="flex:1"><div class="sk" style="width:60%"></div><div class="sk" style="width:50%"></div></div></div></div>')
     elif kind == "chat":
-        inner = (f'{sb}<div class="chdr"><div class="av">DP</div><div><div class="nm" style="font-size:25px">Davi Portela <span class="badge">FUNDADOR</span></div><div class="meta">Pedido de orçamento</div></div></div>'
-                 '<div class="msgs"><div class="bb in">Oi, Davi! Vi teu portfólio. Casamento dia 12/06/2027 em BH, umas 8 horas. Você tem a data livre?<div class="hm">19:02</div></div>'
+        inner = (f'{sb}<div class="chdr"><div class="av">AS</div><div><div class="nm" style="font-size:25px">Alisson Silva <span class="badge">FUNDADOR</span></div><div class="meta">Pedido de orçamento</div></div></div>'
+                 '<div class="msgs"><div class="bb in">Oi, Alisson! Vi teu portfólio. Casamento dia 12/06/2027 em BH, umas 8 horas. Você tem a data livre?<div class="hm">19:02</div></div>'
                  '<div class="bb out">Oi! Tenho sim 😊 Me conta como você imagina o dia que eu já te mando a proposta.<div class="hm" style="color:rgba(8,7,5,.6)">19:04</div></div>'
                  '<div class="bb in">Cerimônia às 16h e festa no mesmo lugar. Queria foto e vídeo.<div class="hm">19:06</div></div></div>'
                  '<div class="inp" style="position:absolute;left:30px;right:30px;bottom:40px;font-size:21px;color:#7E7566">Escreva uma mensagem…</div>')
@@ -244,13 +244,13 @@ def phone(kind, dados=None):
         def pk(n, p, d, tag=""):
             t = f'<span class="tag">{tag}</span>' if tag else ""
             return f'<div class="card"><div class="pk"><span class="pn">{n}</span><span class="pp">{p}</span></div><div class="pd">{d}</div>{t}</div>'
-        inner = (f'{sb}<div class="card" style="background:transparent;padding:4px 4px 0">{davi}</div>'
+        inner = (f'{sb}<div class="card" style="background:transparent;padding:4px 4px 0">{exemplo}</div>'
                  '<div class="tabs"><span>Portfólio</span><span class="on">Serviços</span><span>Avaliações</span></div>'
                  + pk("Essencial", "R$ 2.400", "Cerimônia e retratos · 4 h · 300 fotos editadas")
                  + pk("Dia inteiro", "R$ 3.900", "Do making of à festa · 8 h · 600 fotos · prévia em 7 dias", "MAIS ESCOLHIDO")
                  + pk("Completo", "R$ 5.800", "Dia inteiro + vídeo de 5 min + segundo fotógrafo"))
     else:  # perfil
-        inner = (f'{sb}<div class="cover"></div><div class="card" style="background:transparent;padding:14px 4px 0;margin-top:-40px">{davi}</div>'
+        inner = (f'{sb}<div class="cover"></div><div class="card" style="background:transparent;padding:14px 4px 0;margin-top:-40px">{exemplo}</div>'
                  '<div class="tabs"><span class="on">Portfólio</span><span>Serviços</span><span>Avaliações</span></div>'
                  '<div class="grid3">' + "".join(f'<div class="th t{(k % 3) + 1}"></div>' for k in range(9)) + '</div>'
                  '<div class="btn" style="margin-top:18px">Pedir orçamento</div>')

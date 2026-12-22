@@ -6,9 +6,11 @@
   3. <saida_json>                documentos `posts/<id>` para gravar no banco do painel
 
 Uso:
-  python3 montar.py posts.json pasta_render pasta_repo pasta_painel saida.json --semana 2026-W49 [--base URL]
+  python3 montar.py posts.json pasta_render pasta_repo pasta_painel saida.json --semana 2026-W49 [--base URL] [--only ID]
+  --semana auto: cada post recebe a semana ISO da própria data (bom para montar várias semanas de uma vez)
 
 posts.json: lista com id, data, formato (reel|carrossel), tema, pilar, titulo, legenda, hashtags, coringa?
+  Opcionais: funcao, meta, fontes (lista de links), nota_agente, horario, colaboradores (até 3 @ autorizados)
 pasta_render: contém carrosseis/<id>/NN.jpg e reels/<id>/{reel.mp4,capa.jpg}
 """
 import argparse, json, secrets, shutil, datetime as dt
@@ -22,12 +24,15 @@ def main():
     ap.add_argument("--semana", required=True)
     ap.add_argument("--base", default="https://artursviana2007.github.io/showframe-midia")
     ap.add_argument("--horario", default="20:40")
+    ap.add_argument("--only")
     a = ap.parse_args()
     posts = json.load(open(a.posts, encoding="utf-8"))
     render, repo, painel = Path(a.render), Path(a.repo), Path(a.painel)
     docs = []
     for p in posts:
         pid = p["id"]
+        if a.only and pid != a.only:
+            continue
         tok = secrets.token_hex(4)
         pub = repo / "m" / f"{pid}-{tok}"; pub.mkdir(parents=True, exist_ok=True)
         loc = painel / "m" / pid; loc.mkdir(parents=True, exist_ok=True)
@@ -41,10 +46,16 @@ def main():
             shutil.copy2(src / f, pub / f); shutil.copy2(src / f, loc / f)
         doc = {k: p.get(k) for k in ("id", "data", "formato", "tema", "pilar", "titulo", "legenda", "hashtags")}
         doc["coringa"] = bool(p.get("coringa"))
+        for k in ("funcao", "meta", "fontes", "nota_agente", "colaboradores"):
+            if p.get(k):
+                doc[k] = p[k]
         doc["semana"] = None if doc["coringa"] else a.semana
-        doc["horario"] = None if doc["coringa"] else a.horario
+        doc["horario"] = None if doc["coringa"] else p.get("horario", a.horario)
         if p.get("data"):
             d = dt.date.fromisoformat(p["data"])
+            if a.semana == "auto" and not doc["coringa"]:
+                iso = d.isocalendar()
+                doc["semana"] = f"{iso[0]}-W{iso[1]:02d}"
             doc["dia_label"] = f"{DIAS[d.weekday()]}, {d.day:02d}/{d.month:02d}"
         if p["formato"] == "reel":
             doc["arquivos"] = [f"m/{pid}/reel.mp4"]; doc["capa"] = f"m/{pid}/capa.jpg"
