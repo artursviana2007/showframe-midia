@@ -7,8 +7,8 @@
     "tipo": "capa",
     "titulo": "O Brasil tem *4 meses* que concentram casamento",
     "numero": "4 em 10",
-    "texto": "casamentos registrados acontecem entre setembro e dezembro. O que vender de janeiro a abril.",
-    "fonte": "Fonte: IBGE, Estatísticas do Registro Civil 2025 (divulgadas em 9/12/2026)."
+    "texto": "casamentos de 2025 aconteceram entre setembro e dezembro. O que vender de janeiro a abril.",
+    "fonte": "Fonte: IBGE, Estatísticas do Registro Civil 2025 (SIDRA), casamentos por mês em que aconteceram."
    },
    {
     "tipo": "colunas",
@@ -16,60 +16,60 @@
     "colunas": [
      [
       "Jan",
-      67.8
+      63.4
      ],
      [
       "Fev",
-      63.0,
+      60.9,
       "baixa"
      ],
      [
       "Mar",
-      64.6
+      63.7
      ],
      [
       "Abr",
-      71.5
+      70.6
      ],
      [
       "Mai",
-      83.2
+      82.7
      ],
      [
       "Jun",
-      74.2
+      72.6
      ],
      [
       "Jul",
-      82.3
+      79.6
      ],
      [
       "Ago",
-      75.1
+      73.9
      ],
      [
       "Set",
-      88.5,
+      87.9,
       "alta"
      ],
      [
       "Out",
-      95.9,
+      93.2,
       "alta"
      ],
      [
       "Nov",
-      97.1,
+      97.0,
       "alta"
      ],
      [
       "Dez",
-      103.7,
+      95.3,
       "alta"
      ]
     ],
-    "texto": "Dezembro teve 103,7 mil. Fevereiro, 63 mil: 39% a menos.",
-    "fonte": "Fonte: IBGE, Estatísticas do Registro Civil 2025 (divulgadas em 9/12/2026)."
+    "texto": "Novembro teve 97 mil. Fevereiro, 60,9 mil: 37% a menos.",
+    "fonte": "Fonte: IBGE, Registro Civil 2025 (SIDRA): casamentos de cônjuges de sexos diferentes, por mês em que aconteceram."
    },
    {
     "tipo": "texto",

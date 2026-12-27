@@ -29,11 +29,13 @@
   "pilar": "Momento",
   "funcao": "Dica com fonte",
   "titulo": "4 em cada 10 casamentos acontecem em 4 meses. E o resto do ano?",
-  "legenda": "4 em cada 10 casamentos registrados no Brasil acontecem entre setembro e dezembro. E o resto do ano? 📅\n\nEm 2025, dezembro teve 103,7 mil casamentos. Fevereiro teve 63 mil.\n\nNo carrossel tem ideia do que vender de janeiro a abril e uma conta de 10 minutos pra achar os teus meses fracos.\n\nQual é o mês mais vazio da tua agenda?\n\nFonte: IBGE, Estatísticas do Registro Civil 2025.\n\nFotografa ou filma? Restam {vagas_restantes} vagas de fundador da Showframe. Manda FUNDADOR no direct.",
+  "legenda": "4 em cada 10 casamentos de 2025 no Brasil aconteceram entre setembro e dezembro. E o resto do ano? 📅\n\nEm 2025, novembro teve 97 mil casamentos. Fevereiro teve 60,9 mil.\n\nNo carrossel tem ideia do que vender de janeiro a abril e uma conta de 10 minutos pra achar os teus meses fracos.\n\nQual é o mês mais vazio da tua agenda?\n\nFonte: IBGE, Estatísticas do Registro Civil 2025 (SIDRA), casamentos por mês em que aconteceram.\n\nFotografa ou filma? Restam {vagas_restantes} vagas de fundador da Showframe. Manda FUNDADOR no direct.",
   "hashtags": "#fotografo #videomaker #fotografodecasamento #planejamento2027 #showframe",
   "fontes": [
-   "https://www.tnh1.com.br/noticia/nid/dezembro-e-o-mes-preferido-do-brasileiro-para-se-casar-veja-o-ranking/"
-  ]
+   "https://sidra.ibge.gov.br/pesquisa/registro-civil/quadros/brasil/2025"
+  ],
+  "meta": "5 salvamentos e envios somados.",
+  "nota_agente": "Conferido em 27/12 na tabela oficial do IBGE (SIDRA, Registro Civil 2025). Os números antigos vinham de uma matéria de jornal e não batiam com o IBGE: eram por mês do registro, e dezembro aparecia com 103,7 mil. Agora o gráfico usa o mês em que o casamento aconteceu: setembro a dezembro somam 373,4 mil de 941 mil (40%, então continua “4 em 10”); o maior mês é novembro (97 mil) e o menor, fevereiro (60,9 mil, 37% a menos). A tabela do IBGE com mês é a de cônjuges de sexos diferentes, e isso está escrito no pé do slide 2. Mudaram o texto da capa, o slide 2 e a legenda; os slides 3 a 5 são os mesmos."
  },
  {
   "id": "2026-12-30-um-da-a-ideia",

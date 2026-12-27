@@ -1,0 +1,187 @@
+[
+ {
+  "id": "coringa-pede-tudo",
+  "fundo": "creme",
+  "slides": [
+   {
+    "tipo": "capa",
+    "titulo": "“Me manda *todas*, até as que ficaram ruins?”",
+    "texto": "E o bruto do vídeo também. 3 respostas prontas pra esse pedido, sem briga.",
+    "destaque": "Salva: uma hora tu vai ouvir isso."
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Por que *não* mandar tudo",
+    "paragrafos": [
+     "**Foto ruim também leva o teu nome.** Ela circula no grupo da família igual à foto boa.",
+     "**Bruto não é o filme.** São horas de câmera ligada, sem cor, sem som tratado e sem corte.",
+     "**Escolher é parte do trabalho.** O cliente contratou o teu olhar, não só o clique."
+    ],
+    "destaque": "Mandar tudo parece gentileza. Na prática, é entregar o rascunho."
+   },
+   {
+    "tipo": "linhas",
+    "titulo": "3 respostas *pra copiar*",
+    "itens": [
+     [
+      "Se ele tem medo de perder algo",
+      "“Nenhum momento ficou de fora. Sentiu falta de alguma cena? Me fala que eu procuro.”"
+     ],
+     [
+      "Se ele quer mais fotos",
+      "“Mandei as que passaram pela minha seleção. Se quiser mais, faço uma seleção extra, à parte.”"
+     ],
+     [
+      "Se pedem o bruto do vídeo",
+      "“O bruto não tem cor nem corte. Se quiser mesmo assim, entra como item extra.”"
+     ]
+    ],
+    "fonte": "As 3 estão na legenda, prontas pra copiar."
+   },
+   {
+    "tipo": "linhas",
+    "titulo": "Pra não ouvir *de novo*",
+    "itens": [
+     [
+      "No orçamento",
+      "Diz quantas fotos, em média, entram na entrega."
+     ],
+     [
+      "No contrato",
+      "Escreve se o bruto vai junto e quanto custa."
+     ],
+     [
+      "Na entrega",
+      "Lembra o combinado antes de mandar o link."
+     ]
+    ],
+    "destaque": "Manda pra quem já ouviu esse pedido."
+   }
+  ]
+ },
+ {
+  "id": "2026-12-28-meses-de-casamento",
+  "fundo": "branco",
+  "slides": [
+   {
+    "tipo": "capa",
+    "titulo": "O Brasil tem *4 meses* que concentram casamento",
+    "numero": "4 em 10",
+    "texto": "casamentos de 2025 aconteceram entre setembro e dezembro. O que vender de janeiro a abril.",
+    "fonte": "Fonte: IBGE, Estatísticas do Registro Civil 2025 (SIDRA), casamentos por mês em que aconteceram."
+   },
+   {
+    "tipo": "colunas",
+    "titulo": "Casamentos por mês, *em mil*",
+    "colunas": [
+     [
+      "Jan",
+      63.4
+     ],
+     [
+      "Fev",
+      60.9,
+      "baixa"
+     ],
+     [
+      "Mar",
+      63.7
+     ],
+     [
+      "Abr",
+      70.6
+     ],
+     [
+      "Mai",
+      82.7
+     ],
+     [
+      "Jun",
+      72.6
+     ],
+     [
+      "Jul",
+      79.6
+     ],
+     [
+      "Ago",
+      73.9
+     ],
+     [
+      "Set",
+      87.9,
+      "alta"
+     ],
+     [
+      "Out",
+      93.2,
+      "alta"
+     ],
+     [
+      "Nov",
+      97.0,
+      "alta"
+     ],
+     [
+      "Dez",
+      95.3,
+      "alta"
+     ]
+    ],
+    "texto": "Novembro teve 97 mil. Fevereiro, 60,9 mil: 37% a menos.",
+    "fonte": "Fonte: IBGE, Registro Civil 2025 (SIDRA): casamentos de cônjuges de sexos diferentes, por mês em que aconteceram."
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Pra quem fecha 6 meses antes, *a temporada começa em março*",
+    "paragrafos": [
+     "Casamento de setembro começa a ser fechado bem antes. Olha no teu histórico: quantos meses antes o casal costuma te chamar?",
+     "Conta esse tempo pra trás a partir de setembro. É aí que teu portfólio de casamento precisa estar em dia."
+    ],
+    "fonte": "O prazo de 6 meses é um exemplo. Usa o teu."
+   },
+   {
+    "tipo": "linhas",
+    "titulo": "O que vender *nos meses fracos*",
+    "itens": [
+     [
+      "Janeiro",
+      "Ensaio de férias e de família, com entrega rápida."
+     ],
+     [
+      "Fevereiro",
+      "Foto pra negócio: quem começa o ano precisa de imagem nova."
+     ],
+     [
+      "Março",
+      "Ensaio de casal pra quem casa no fim do ano."
+     ],
+     [
+      "Abril",
+      "Dia das Mães: divulga antes, fotografa antes."
+     ]
+    ],
+    "fonte": "Sugestões nossas, a partir dos meses com menos casamentos."
+   },
+   {
+    "tipo": "linhas",
+    "titulo": "Faz a tua *conta de 10 minutos*",
+    "itens": [
+     [
+      "Lista teus trabalhos de 2026",
+      "Só mês e valor."
+     ],
+     [
+      "Marca os 3 meses mais vazios",
+      "São esses que precisam de um plano."
+     ],
+     [
+      "Escolhe um serviço pra cada um",
+      "E divulga 6 semanas antes. O de janeiro começa hoje."
+     ]
+    ],
+    "destaque": "Faz ainda esta semana."
+   }
+  ]
+ }
+]
