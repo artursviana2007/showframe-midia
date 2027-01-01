@@ -7,7 +7,7 @@ Uso:
 
 animados.json: lista de posts
   {"id": "2027-01-03-tema",
-   "clipes": {"nome": {"arquivo": "motor/clipes/x.mp4", "ini": 0.2, "dur": 1.0, "crop": "1080:900:0:200", "tam": [936, 780], "lento": 5}},
+   "clipes": {"nome": {"arquivo": "/home/claude/clipes/x.mp4", "ini": 0.2, "dur": 1.0, "crop": "1080:900:0:200", "tam": [936, 780], "lento": 5}},
    "css": "regras extras (opcional)",
    "slides": [{"fundo": "preto|dourado|creme|branco", "dur": 5, "html": "..."}]}
   arquivo: caminho a partir da raiz do repositório, ou absoluto. crop: largura:altura:x:y no vídeo original.
@@ -19,6 +19,7 @@ Atributos que dão movimento:
   data-entra="0.4"            aparece nesse segundo (data-de="esq" vem da esquerda)
   data-num="23" data-de-num="0" data-ini="0" data-conta="1.3"     número que conta; data-fmt="hora" mostra minutos como 8h20
   data-pulsa="1.2"            dá um pulso nesse segundo
+  data-gira="3000" data-de-giro="0" data-ini data-conta     gira tantos graus (ponteiro de relógio)
   data-altura="600" data-ini  barra que cresce
   data-revela="0.2,3.2"       vai aparecendo de cima para baixo (recibo saindo da impressora)
 
@@ -54,6 +55,7 @@ document.querySelectorAll('.foto').forEach((e,i)=>{const f=F[e.dataset.clipe],im
 document.querySelectorAll('[data-entra]').forEach(e=>{const p=ez((t-N(e,'entra',0))/.45);e.style.opacity=p;e.style.transform=e.dataset.de==='esq'?`translateX(${(1-p)*-30}px)`:`translateY(${(1-p)*22}px)`});
 document.querySelectorAll('[data-num]').forEach(e=>{const a=N(e,'deNum',0),b=+e.dataset.num,v=Math.round(a+(b-a)*ez((t-N(e,'ini',0))/N(e,'conta',1.3)));
  e.textContent=e.dataset.fmt==='hora'?Math.floor(v/60)+'h'+String(v%60).padStart(2,'0'):v.toLocaleString('pt-BR')});
+document.querySelectorAll('[data-gira]').forEach(e=>{const a=N(e,'deGiro',0),x=cl((t-N(e,'ini',0))/N(e,'conta',4)),q=x*x*(3-2*x);e.style.transform=`rotate(${a+(+e.dataset.gira)*q}deg)`});
 document.querySelectorAll('[data-pulsa]').forEach(e=>{const p=(t-N(e,'pulsa',0))/.4;e.style.transform=`scale(${p>0&&p<1?1+.12*Math.sin(Math.PI*p):1})`});
 document.querySelectorAll('[data-altura]').forEach(e=>{e.style.height=Math.max(8,e.dataset.altura*ez((t-N(e,'ini',0))/.8))+'px'});
 document.querySelectorAll('[data-revela]').forEach(e=>{const [a,b]=e.dataset.revela.split(',').map(Number),p=cl((t-a)/(b-a)),h=e.offsetHeight,y=p>=1?h+200:Math.round(p*h/44)*44;e.style.clipPath=`inset(-200px -200px ${h-y}px -200px)`});

@@ -1,25 +1,13 @@
 [
  {
   "id": "2027-01-03-so-uma-fotinho-animado",
-  "clipes": {
-   "serio": {
-    "arquivo": "motor/clipes/artur-olhar-serio.mp4",
-    "ini": 0.12,
-    "dur": 0.8,
-    "crop": "1080:1000:0:150",
-    "tam": [
-     760,
-     704
-    ],
-    "lento": 6.9
-   }
-  },
+  "clipes": {},
   "css": ".rc{position:absolute;background:#FFFDF8;color:#17130D;padding:52px 52px 64px;box-shadow:0 30px 60px rgba(60,35,0,.3);clip-path:none}.ln{display:flex;justify-content:space-between;font-family:Mono;font-weight:600;font-size:40px;line-height:1.84;white-space:nowrap}.ds{border-top:5px dashed #17130D;margin:18px 0 16px}",
   "slides": [
    {
     "fundo": "preto",
     "dur": 5,
-    "html": "<div class=\"foto\" data-clipe=\"serio\" data-rot=\"-1.8\" style=\"left:138px;top:52px\">eu, ouvindo isso</div><div class=\"a h\" style=\"left:68px;top:892px;font-size:106px;white-space:nowrap\">“É só uma fotinho,<br><span class=\"i\" style=\"font-size:138px;line-height:.9;color:{ac}\">rapidinho.”</span></div><div class=\"a t\" style=\"left:72px;top:1142px\">O recibo que o cliente não vê.</div>"
+    "html": "<div class=\"foto\" data-rot=\"-1.8\" style=\"left:138px;top:48px;width:804px\"><div style=\"background:#E8B94A;height:704px;margin-bottom:14px;padding-top:20px\"><div style=\"position:relative;width:580px;height:580px;border-radius:50%;background:#FFFDF8;border:16px solid #17130D;box-sizing:content-box;margin:26px auto 30px\"><i style=\"position:absolute;left:284px;top:22px;width:12px;height:44px;background:#17130D;border-radius:4px;transform-origin:50% 268px;transform:rotate(0deg)\"></i><i style=\"position:absolute;left:287px;top:22px;width:6px;height:26px;background:#17130D;border-radius:4px;transform-origin:50% 268px;transform:rotate(30deg)\"></i><i style=\"position:absolute;left:287px;top:22px;width:6px;height:26px;background:#17130D;border-radius:4px;transform-origin:50% 268px;transform:rotate(60deg)\"></i><i style=\"position:absolute;left:284px;top:22px;width:12px;height:44px;background:#17130D;border-radius:4px;transform-origin:50% 268px;transform:rotate(90deg)\"></i><i style=\"position:absolute;left:287px;top:22px;width:6px;height:26px;background:#17130D;border-radius:4px;transform-origin:50% 268px;transform:rotate(120deg)\"></i><i style=\"position:absolute;left:287px;top:22px;width:6px;height:26px;background:#17130D;border-radius:4px;transform-origin:50% 268px;transform:rotate(150deg)\"></i><i style=\"position:absolute;left:284px;top:22px;width:12px;height:44px;background:#17130D;border-radius:4px;transform-origin:50% 268px;transform:rotate(180deg)\"></i><i style=\"position:absolute;left:287px;top:22px;width:6px;height:26px;background:#17130D;border-radius:4px;transform-origin:50% 268px;transform:rotate(210deg)\"></i><i style=\"position:absolute;left:287px;top:22px;width:6px;height:26px;background:#17130D;border-radius:4px;transform-origin:50% 268px;transform:rotate(240deg)\"></i><i style=\"position:absolute;left:284px;top:22px;width:12px;height:44px;background:#17130D;border-radius:4px;transform-origin:50% 268px;transform:rotate(270deg)\"></i><i style=\"position:absolute;left:287px;top:22px;width:6px;height:26px;background:#17130D;border-radius:4px;transform-origin:50% 268px;transform:rotate(300deg)\"></i><i style=\"position:absolute;left:287px;top:22px;width:6px;height:26px;background:#17130D;border-radius:4px;transform-origin:50% 268px;transform:rotate(330deg)\"></i><b style=\"position:absolute;left:280px;top:125px;width:20px;height:165px;border-radius:10px;background:#17130D;transform-origin:50% 100%\" data-gira=\"250\" data-de-giro=\"60\" data-ini=\"0.5\" data-conta=\"3.6\"></b><b style=\"position:absolute;left:283px;top:55px;width:14px;height:235px;border-radius:7px;background:#C0392B;transform-origin:50% 100%\" data-gira=\"3000\" data-de-giro=\"0\" data-ini=\"0.5\" data-conta=\"3.6\"></b><b style=\"position:absolute;left:268px;top:268px;width:44px;height:44px;border-radius:50%;background:#17130D\"></b></div></div>começou às 14h</div><div class=\"a h\" style=\"left:68px;top:896px;font-size:106px;white-space:nowrap\">“É só uma fotinho,<br><span class=\"i\" style=\"font-size:138px;line-height:.9;color:{ac}\">rapidinho.”</span></div><div class=\"a t\" style=\"left:72px;top:1146px\">O recibo que o cliente não vê.</div>"
    },
    {
     "fundo": "dourado",
