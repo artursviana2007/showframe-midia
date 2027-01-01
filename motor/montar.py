@@ -9,8 +9,9 @@ Uso:
   python3 montar.py posts.json pasta_render pasta_repo pasta_painel saida.json --semana 2026-W49 [--base URL] [--only ID]
   --semana auto: cada post recebe a semana ISO da própria data (bom para montar várias semanas de uma vez)
 
-posts.json: lista com id, data, formato (reel|carrossel), tema, pilar, titulo, legenda, hashtags, coringa?
+posts.json: lista com id, data, formato (reel|carrossel|carrossel_animado), tema, pilar, titulo, legenda, hashtags, coringa?
   Opcionais: funcao, meta, fontes (lista de links), nota_agente, horario, colaboradores (até 3 @ autorizados)
+carrossel_animado (motor/animado.py): vídeos NN.mp4 em arquivos/urls e a tela parada NN.jpg em paradas
 pasta_render: contém carrosseis/<id>/NN.jpg e reels/<id>/{reel.mp4,capa.jpg}
 """
 import argparse, json, secrets, shutil, datetime as dt
@@ -46,7 +47,7 @@ def main():
             shutil.copy2(src / f, pub / f); shutil.copy2(src / f, loc / f)
         doc = {k: p.get(k) for k in ("id", "data", "formato", "tema", "pilar", "titulo", "legenda", "hashtags")}
         doc["coringa"] = bool(p.get("coringa"))
-        for k in ("funcao", "meta", "fontes", "nota_agente", "colaboradores"):
+        for k in ("funcao", "meta", "fontes", "nota_agente", "colaboradores", "substitui"):
             if p.get(k):
                 doc[k] = p[k]
         doc["semana"] = None if doc["coringa"] else a.semana
@@ -60,6 +61,12 @@ def main():
         if p["formato"] == "reel":
             doc["arquivos"] = [f"m/{pid}/reel.mp4"]; doc["capa"] = f"m/{pid}/capa.jpg"
             doc["urls"] = [f"{a.base}/m/{pid}-{tok}/reel.mp4"]; doc["capa_url"] = f"{a.base}/m/{pid}-{tok}/capa.jpg"
+        elif p["formato"] == "carrossel_animado":
+            vid = sorted(f.name for f in src.glob("*.mp4"))
+            if len(vid) != len(files) or not 2 <= len(vid) <= 10: raise SystemExit(f"{pid}: {len(vid)} vídeos para {len(files)} telas paradas")
+            for f in vid: shutil.copy2(src / f, pub / f); shutil.copy2(src / f, loc / f)
+            doc["arquivos"] = [f"m/{pid}/{f}" for f in vid]; doc["paradas"] = [f"m/{pid}/{f}" for f in files]
+            doc["urls"] = [f"{a.base}/m/{pid}-{tok}/{f}" for f in vid]
         else:
             doc["arquivos"] = [f"m/{pid}/{f}" for f in files]
             doc["urls"] = [f"{a.base}/m/{pid}-{tok}/{f}" for f in files]
